@@ -1,0 +1,341 @@
+[
+  {
+    "id": "prog-01",
+    "title": "鼓舞潇湘 · 长沙专场",
+    "sample": true,
+    "date": "2024-11-16",
+    "place": "长沙（示例剧场）",
+    "synopsis": "示例专题演出。在长沙（示例剧场）串起《两创赋美、鼓从苗山来、摆手司城》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-18",
+      "work-01",
+      "work-04"
+    ],
+    "repertoireIds": [
+      "rep-01",
+      "rep-16"
+    ],
+    "mediaIds": [
+      "med-prog-01-img",
+      "med-prog-01-vid"
+    ]
+  },
+  {
+    "id": "prog-02",
+    "title": "边城鼓乐夜",
+    "sample": true,
+    "date": "2024-08-20",
+    "place": "凤凰古城（示例）",
+    "synopsis": "示例专题演出。在凤凰古城（示例）串起《边城一鼓》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-02"
+    ],
+    "repertoireIds": [
+      "rep-03",
+      "rep-04"
+    ],
+    "mediaIds": [
+      "med-prog-02-img",
+      "med-prog-02-vid"
+    ]
+  },
+  {
+    "id": "prog-03",
+    "title": "苗岭鼓声",
+    "sample": true,
+    "date": "2024-09-12",
+    "place": "花垣县（示例）",
+    "synopsis": "示例专题演出。在花垣县（示例）串起《鼓从苗山来》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-01"
+    ],
+    "repertoireIds": [
+      "rep-01",
+      "rep-02"
+    ],
+    "mediaIds": [
+      "med-prog-03-img",
+      "med-prog-03-vid"
+    ]
+  },
+  {
+    "id": "prog-04",
+    "title": "德夯之夜",
+    "sample": true,
+    "date": "2024-07-06",
+    "place": "吉首德夯（示例）",
+    "synopsis": "示例专题演出。在吉首德夯（示例）串起《德夯星夜》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-03"
+    ],
+    "repertoireIds": [
+      "rep-05",
+      "rep-06"
+    ],
+    "mediaIds": [
+      "med-prog-04-img",
+      "med-prog-04-vid"
+    ]
+  },
+  {
+    "id": "prog-05",
+    "title": "摆手司城",
+    "sample": true,
+    "date": "2024-10-01",
+    "place": "永顺老司城（示例）",
+    "synopsis": "示例专题演出。在永顺老司城（示例）串起《摆手司城》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-04"
+    ],
+    "repertoireIds": [
+      "rep-16",
+      "rep-17"
+    ],
+    "mediaIds": [
+      "med-prog-05-img",
+      "med-prog-05-vid"
+    ]
+  },
+  {
+    "id": "prog-06",
+    "title": "捞车毛古斯展演",
+    "sample": true,
+    "date": "2024-10-18",
+    "place": "龙山捞车（示例）",
+    "synopsis": "示例专题演出。在龙山捞车（示例）串起《毛古斯·捞车》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-05"
+    ],
+    "repertoireIds": [
+      "rep-19",
+      "rep-20"
+    ],
+    "mediaIds": [
+      "med-prog-06-img",
+      "med-prog-06-vid"
+    ]
+  },
+  {
+    "id": "prog-07",
+    "title": "皇都芦笙夜",
+    "sample": true,
+    "date": "2024-11-02",
+    "place": "通道皇都（示例）",
+    "synopsis": "示例专题演出。在通道皇都（示例）串起《芦笙夜话》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-07"
+    ],
+    "repertoireIds": [
+      "rep-28"
+    ],
+    "mediaIds": [
+      "med-prog-07-img",
+      "med-prog-07-vid"
+    ]
+  },
+  {
+    "id": "prog-08",
+    "title": "坪坦多耶歌会",
+    "sample": true,
+    "date": "2024-11-23",
+    "place": "通道坪坦（示例）",
+    "synopsis": "示例专题演出。在通道坪坦（示例）串起《多耶坪坦》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-08"
+    ],
+    "repertoireIds": [
+      "rep-29"
+    ],
+    "mediaIds": [
+      "med-prog-08-img",
+      "med-prog-08-vid"
+    ]
+  },
+  {
+    "id": "prog-09",
+    "title": "高椅古韵",
+    "sample": true,
+    "date": "2025-01-08",
+    "place": "会同高椅（示例）",
+    "synopsis": "示例专题演出。在会同高椅（示例）串起《高椅哆耶》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-09"
+    ],
+    "repertoireIds": [
+      "rep-30"
+    ],
+    "mediaIds": [
+      "med-prog-09-img",
+      "med-prog-09-vid"
+    ]
+  },
+  {
+    "id": "prog-10",
+    "title": "盘王长鼓",
+    "sample": true,
+    "date": "2024-11-28",
+    "place": "江华县（示例）",
+    "synopsis": "示例专题演出。在江华县（示例）串起《长鼓盘王》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-10"
+    ],
+    "repertoireIds": [
+      "rep-33"
+    ],
+    "mediaIds": [
+      "med-prog-10-img",
+      "med-prog-10-vid"
+    ]
+  },
+  {
+    "id": "prog-11",
+    "title": "勾蓝瑶寨专场",
+    "sample": true,
+    "date": "2024-12-06",
+    "place": "江永勾蓝（示例）",
+    "synopsis": "示例专题演出。在江永勾蓝（示例）串起《勾蓝瑶色》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-11"
+    ],
+    "repertoireIds": [
+      "rep-34"
+    ],
+    "mediaIds": [
+      "med-prog-11-img",
+      "med-prog-11-vid"
+    ]
+  },
+  {
+    "id": "prog-12",
+    "title": "花瑶呜哇",
+    "sample": true,
+    "date": "2024-08-30",
+    "place": "隆回虎形山（示例）",
+    "synopsis": "示例专题演出。在隆回虎形山（示例）串起《呜哇花瑶》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-12"
+    ],
+    "repertoireIds": [
+      "rep-33"
+    ],
+    "mediaIds": [
+      "med-prog-12-img",
+      "med-prog-12-vid"
+    ]
+  },
+  {
+    "id": "prog-13",
+    "title": "仗鼓白族",
+    "sample": true,
+    "date": "2024-09-22",
+    "place": "桑植芙蓉桥（示例）",
+    "synopsis": "示例专题演出。在桑植芙蓉桥（示例）串起《仗鼓少年、九子鞭》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-13",
+      "work-14"
+    ],
+    "repertoireIds": [
+      "rep-35"
+    ],
+    "mediaIds": [
+      "med-prog-13-img",
+      "med-prog-13-vid"
+    ]
+  },
+  {
+    "id": "prog-14",
+    "title": "梅山祭",
+    "sample": true,
+    "date": "2025-02-14",
+    "place": "安化县（示例）",
+    "synopsis": "示例专题演出。在安化县（示例）串起《梅山火》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-15"
+    ],
+    "repertoireIds": [],
+    "mediaIds": [
+      "med-prog-14-img",
+      "med-prog-14-vid"
+    ]
+  },
+  {
+    "id": "prog-15",
+    "title": "香火龙夜",
+    "sample": true,
+    "date": "2025-02-20",
+    "place": "汝城县（示例）",
+    "synopsis": "示例专题演出。在汝城县（示例）串起《香火龙》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-16"
+    ],
+    "repertoireIds": [
+      "rep-36"
+    ],
+    "mediaIds": [
+      "med-prog-15-img",
+      "med-prog-15-vid"
+    ]
+  },
+  {
+    "id": "prog-16",
+    "title": "校园非遗季",
+    "sample": true,
+    "date": "2025-04-12",
+    "place": "长沙高校美育点（示例）",
+    "synopsis": "示例专题演出。在长沙高校美育点（示例）串起《山那边的课、摆手司城》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-17",
+      "work-04"
+    ],
+    "repertoireIds": [
+      "rep-04",
+      "rep-27"
+    ],
+    "mediaIds": [
+      "med-prog-16-img",
+      "med-prog-16-vid"
+    ]
+  },
+  {
+    "id": "prog-17",
+    "title": "山那边汇报展演",
+    "sample": true,
+    "date": "2025-05-18",
+    "place": "吉首（示例）",
+    "synopsis": "示例专题演出。在吉首（示例）串起《山那边的课》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-17"
+    ],
+    "repertoireIds": [
+      "rep-01",
+      "rep-28",
+      "rep-33"
+    ],
+    "mediaIds": [
+      "med-prog-17-img",
+      "med-prog-17-vid"
+    ]
+  },
+  {
+    "id": "prog-18",
+    "title": "两创赋美成果展演",
+    "sample": true,
+    "date": "2025-06-08",
+    "place": "长沙（示例剧场）",
+    "synopsis": "示例专题演出。在长沙（示例剧场）串起《两创赋美、长鼓盘王、仗鼓少年》。票务、演职员表和全场录像都还是空位。",
+    "workIds": [
+      "work-18",
+      "work-10",
+      "work-13"
+    ],
+    "repertoireIds": [
+      "rep-05",
+      "rep-16",
+      "rep-35"
+    ],
+    "mediaIds": [
+      "med-prog-18-img",
+      "med-prog-18-vid"
+    ]
+  }
+]

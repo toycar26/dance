@@ -1,0 +1,90 @@
+[
+  {
+    "id": "book-01",
+    "title": "湖南民族舞蹈田野读本",
+    "sample": true,
+    "audience": "工作坊学员",
+    "synopsis": "示例教材。按苗、土家、侗、瑶、白和梅山、湘南社火分章的田野导读。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-01-img",
+      "med-book-01-vid"
+    ]
+  },
+  {
+    "id": "book-02",
+    "title": "鼓舞进课堂教师用书",
+    "sample": true,
+    "audience": "中小学教师",
+    "synopsis": "示例教材。课堂步骤、队形和安全提示，供美育课直接取用。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-02-img",
+      "med-book-02-vid"
+    ]
+  },
+  {
+    "id": "book-03",
+    "title": "苗鼓基础教程",
+    "sample": true,
+    "audience": "零基础学员",
+    "synopsis": "示例教材。猴儿鼓与花鼓的基本击法、站位和轮换。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-03-img",
+      "med-book-03-vid"
+    ]
+  },
+  {
+    "id": "book-04",
+    "title": "摆手舞校园读本",
+    "sample": true,
+    "audience": "中学社团",
+    "synopsis": "示例教材。小摆手步伐、摆手歌选段和教室队形。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-04-img",
+      "med-book-04-vid"
+    ]
+  },
+  {
+    "id": "book-05",
+    "title": "侗族芦笙舞步",
+    "sample": true,
+    "audience": "社团与社区",
+    "synopsis": "示例教材。踩堂、多耶的入门节奏，可用替代乐器上课。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-05-img",
+      "med-book-05-vid"
+    ]
+  },
+  {
+    "id": "book-06",
+    "title": "瑶族长鼓十二段",
+    "sample": true,
+    "audience": "有基础的学员",
+    "synopsis": "示例教材。长鼓段落结构笔记，先学握鼓和前四段。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-06-img",
+      "med-book-06-vid"
+    ]
+  },
+  {
+    "id": "book-07",
+    "title": "非遗舞蹈美育指南",
+    "sample": true,
+    "audience": "教研组",
+    "synopsis": "示例教材。目标、评价，以及拍摄、署名和回访的伦理。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-07-img",
+      "med-book-07-vid"
+    ]
+  },
+  {
+    "id": "book-08",
+    "title": "山那边课程手册",
+    "sample": true,
+    "audience": "支教志愿者",
+    "synopsis": "示例教材。三日课程、回访提纲和不能做的事。封面与样章都还没放入。",
+    "mediaIds": [
+      "med-book-08-img",
+      "med-book-08-vid"
+    ]
+  }
+]

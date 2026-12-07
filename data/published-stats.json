@@ -1,0 +1,61 @@
+{
+  "heritage": [
+    {
+      "id": "keyCounties",
+      "value": "22",
+      "unit": "个重点县域",
+      "ledgerKey": "counties"
+    },
+    {
+      "id": "villages",
+      "value": "149",
+      "unit": "座古村落",
+      "ledgerKey": "villages"
+    },
+    {
+      "id": "danceTypes",
+      "value": "54",
+      "unit": "个核心舞种",
+      "ledgerKey": "danceTypes"
+    },
+    {
+      "id": "inheritors",
+      "value": "200+",
+      "unit": "位传承人",
+      "ledgerKey": "inheritors"
+    },
+    {
+      "id": "originalWorks",
+      "value": "60+",
+      "unit": "部原创作品",
+      "ledgerKey": "originalWorks",
+      "href": "/transform#works"
+    },
+    {
+      "id": "audience",
+      "value": "150万+",
+      "unit": "辐射受众"
+    }
+  ],
+  "stage": [
+    {
+      "id": "performances",
+      "value": "18",
+      "unit": "场专题演出",
+      "ledgerKey": "programs"
+    },
+    {
+      "id": "stageWorks",
+      "value": "100+",
+      "unit": "部舞台作品",
+      "ledgerKey": "repertoire"
+    },
+    {
+      "id": "originalWorks",
+      "value": "60+",
+      "unit": "部原创作品",
+      "ledgerKey": "originalWorks",
+      "href": "/transform#works"
+    }
+  ]
+}

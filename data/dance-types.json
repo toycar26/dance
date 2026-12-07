@@ -1,0 +1,650 @@
+[
+  {
+    "id": "d-01",
+    "name": "花垣苗族猴儿鼓舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "huayuan"
+    ],
+    "instrument": "猴儿鼓",
+    "summary": "示例归纳。花垣苗族猴儿鼓舞归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下猴儿鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-02",
+    "name": "花垣苗族四面鼓",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "huayuan"
+    ],
+    "instrument": "四面鼓",
+    "summary": "示例归纳。花垣苗族四面鼓归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下四面鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-03",
+    "name": "凤凰苗族鼓舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "fenghuang"
+    ],
+    "instrument": "花鼓",
+    "summary": "示例归纳。凤凰苗族鼓舞归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下花鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-04",
+    "name": "凤凰苗族接龙舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族接龙舞",
+    "countyIds": [
+      "fenghuang"
+    ],
+    "instrument": "鼓与唢呐",
+    "summary": "示例归纳。凤凰苗族接龙舞归入「苗族接龙舞」，发生在对应县域的村寨节庆或仪式里。台账先记下鼓与唢呐、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-05",
+    "name": "凤凰腊尔山跳香",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族跳香",
+    "countyIds": [
+      "fenghuang"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。凤凰腊尔山跳香归入「苗族跳香」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-06",
+    "name": "吉首德夯苗鼓",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "jishou"
+    ],
+    "instrument": "苗鼓",
+    "summary": "示例归纳。吉首德夯苗鼓归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下苗鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-07",
+    "name": "吉首矮寨团圆鼓舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "jishou"
+    ],
+    "instrument": "团圆鼓",
+    "summary": "示例归纳。吉首矮寨团圆鼓舞归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下团圆鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-08",
+    "name": "泸溪踏虎苗鼓",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "luxi"
+    ],
+    "instrument": "苗鼓",
+    "summary": "示例归纳。泸溪踏虎苗鼓归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下苗鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-09",
+    "name": "保靖吕洞鼓舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "baojing"
+    ],
+    "instrument": "大鼓",
+    "summary": "示例归纳。保靖吕洞鼓舞归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下大鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-10",
+    "name": "麻阳盘瓠祭舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族祭舞",
+    "countyIds": [
+      "mayang"
+    ],
+    "instrument": "鼓与号",
+    "summary": "示例归纳。麻阳盘瓠祭舞归入「苗族祭舞」，发生在对应县域的村寨节庆或仪式里。台账先记下鼓与号、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-11",
+    "name": "麻阳苗族花鼓",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "mayang"
+    ],
+    "instrument": "花鼓",
+    "summary": "示例归纳。麻阳苗族花鼓归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下花鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-12",
+    "name": "城步苗族吊龙舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族吊龙",
+    "countyIds": [
+      "chengbu"
+    ],
+    "instrument": "龙鼓",
+    "summary": "示例归纳。城步苗族吊龙舞归入「苗族吊龙」，发生在对应县域的村寨节庆或仪式里。台账先记下龙鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-13",
+    "name": "城步长安营鼓舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "chengbu"
+    ],
+    "instrument": "大鼓",
+    "summary": "示例归纳。城步长安营鼓舞归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下大鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-14",
+    "name": "绥宁苗族芦笙舞",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族芦笙舞",
+    "countyIds": [
+      "suining"
+    ],
+    "instrument": "芦笙",
+    "summary": "示例归纳。绥宁苗族芦笙舞归入「苗族芦笙舞」，发生在对应县域的村寨节庆或仪式里。台账先记下芦笙、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-15",
+    "name": "靖州地笋歌鼟踏歌",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族歌鼟",
+    "countyIds": [
+      "jingzhou"
+    ],
+    "instrument": "歌与踏步",
+    "summary": "示例归纳。靖州地笋歌鼟踏歌归入「苗族歌鼟」，发生在对应县域的村寨节庆或仪式里。台账先记下歌与踏步、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-16",
+    "name": "泸溪浦市苗鼓",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "parentGenre": "苗族鼓舞",
+    "countyIds": [
+      "luxi"
+    ],
+    "instrument": "苗鼓",
+    "summary": "示例归纳。泸溪浦市苗鼓归入「苗族鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下苗鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-17",
+    "name": "永顺双凤摆手舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "yongshun"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。永顺双凤摆手舞归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-18",
+    "name": "永顺老司城摆手舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "yongshun"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。永顺老司城摆手舞归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-19",
+    "name": "永顺颗砂大摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "yongshun"
+    ],
+    "instrument": "大锣",
+    "summary": "示例归纳。永顺颗砂大摆手归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下大锣、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-20",
+    "name": "龙山捞车毛古斯",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族毛古斯",
+    "countyIds": [
+      "longshan"
+    ],
+    "instrument": "身体与呼号",
+    "summary": "示例归纳。龙山捞车毛古斯归入「土家族毛古斯」，发生在对应县域的村寨节庆或仪式里。台账先记下身体与呼号、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-21",
+    "name": "龙山农车毛古斯",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族毛古斯",
+    "countyIds": [
+      "longshan"
+    ],
+    "instrument": "身体与呼号",
+    "summary": "示例归纳。龙山农车毛古斯归入「土家族毛古斯」，发生在对应县域的村寨节庆或仪式里。台账先记下身体与呼号、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-22",
+    "name": "龙山靛房摆手舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "longshan"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。龙山靛房摆手舞归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-23",
+    "name": "古丈默戎摆手舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "guzhang"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。古丈默戎摆手舞归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-24",
+    "name": "古丈高峰铜铃舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族铜铃舞",
+    "countyIds": [
+      "guzhang"
+    ],
+    "instrument": "八宝铜铃",
+    "summary": "示例归纳。古丈高峰铜铃舞归入「土家族铜铃舞」，发生在对应县域的村寨节庆或仪式里。台账先记下八宝铜铃、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-25",
+    "name": "保靖碗米坡八宝铜铃",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族铜铃舞",
+    "countyIds": [
+      "baojing"
+    ],
+    "instrument": "八宝铜铃",
+    "summary": "示例归纳。保靖碗米坡八宝铜铃归入「土家族铜铃舞」，发生在对应县域的村寨节庆或仪式里。台账先记下八宝铜铃、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-26",
+    "name": "吉首丹青舍巴舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族舍巴日",
+    "countyIds": [
+      "jishou"
+    ],
+    "instrument": "摆手锣鼓",
+    "summary": "示例归纳。吉首丹青舍巴舞归入「土家族舍巴日」，发生在对应县域的村寨节庆或仪式里。台账先记下摆手锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-27",
+    "name": "龙山洗车河摆手舞",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "longshan"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。龙山洗车河摆手舞归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-28",
+    "name": "永顺和平小摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "parentGenre": "土家族摆手舞",
+    "countyIds": [
+      "yongshun"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。永顺和平小摆手归入「土家族摆手舞」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-29",
+    "name": "通道皇都芦笙舞",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族芦笙舞",
+    "countyIds": [
+      "tongdao"
+    ],
+    "instrument": "芦笙",
+    "summary": "示例归纳。通道皇都芦笙舞归入「侗族芦笙舞」，发生在对应县域的村寨节庆或仪式里。台账先记下芦笙、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-30",
+    "name": "通道坪坦多耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族多耶",
+    "countyIds": [
+      "tongdao"
+    ],
+    "instrument": "多耶歌",
+    "summary": "示例归纳。通道坪坦多耶归入「侗族多耶」，发生在对应县域的村寨节庆或仪式里。台账先记下多耶歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-31",
+    "name": "会同高椅哆耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族哆耶",
+    "countyIds": [
+      "huitong"
+    ],
+    "instrument": "哆耶歌",
+    "summary": "示例归纳。会同高椅哆耶归入「侗族哆耶」，发生在对应县域的村寨节庆或仪式里。台账先记下哆耶歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-32",
+    "name": "会同金子岩哆耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族哆耶",
+    "countyIds": [
+      "huitong"
+    ],
+    "instrument": "哆耶歌",
+    "summary": "示例归纳。会同金子岩哆耶归入「侗族哆耶」，发生在对应县域的村寨节庆或仪式里。台账先记下哆耶歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-33",
+    "name": "芷江碧涌芦笙舞",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族芦笙舞",
+    "countyIds": [
+      "zhijiang"
+    ],
+    "instrument": "芦笙",
+    "summary": "示例归纳。芷江碧涌芦笙舞归入「侗族芦笙舞」，发生在对应县域的村寨节庆或仪式里。台账先记下芦笙、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-34",
+    "name": "芷江罗卜田多耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族多耶",
+    "countyIds": [
+      "zhijiang"
+    ],
+    "instrument": "多耶歌",
+    "summary": "示例归纳。芷江罗卜田多耶归入「侗族多耶」，发生在对应县域的村寨节庆或仪式里。台账先记下多耶歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-35",
+    "name": "新晃凉伞多耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族多耶",
+    "countyIds": [
+      "xinhuang"
+    ],
+    "instrument": "多耶歌",
+    "summary": "示例归纳。新晃凉伞多耶归入「侗族多耶」，发生在对应县域的村寨节庆或仪式里。台账先记下多耶歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-36",
+    "name": "新晃贡溪拦路舞",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族拦路舞",
+    "countyIds": [
+      "xinhuang"
+    ],
+    "instrument": "拦路歌",
+    "summary": "示例归纳。新晃贡溪拦路舞归入「侗族拦路舞」，发生在对应县域的村寨节庆或仪式里。台账先记下拦路歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-37",
+    "name": "靖州藕团侗族芦笙",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族芦笙舞",
+    "countyIds": [
+      "jingzhou"
+    ],
+    "instrument": "芦笙",
+    "summary": "示例归纳。靖州藕团侗族芦笙归入「侗族芦笙舞」，发生在对应县域的村寨节庆或仪式里。台账先记下芦笙、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-38",
+    "name": "绥宁黄桑哆耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "parentGenre": "侗族哆耶",
+    "countyIds": [
+      "suining"
+    ],
+    "instrument": "哆耶歌",
+    "summary": "示例归纳。绥宁黄桑哆耶归入「侗族哆耶」，发生在对应县域的村寨节庆或仪式里。台账先记下哆耶歌、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-39",
+    "name": "江华瑶族长鼓舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "瑶族长鼓舞",
+    "countyIds": [
+      "jianghua"
+    ],
+    "instrument": "长鼓",
+    "summary": "示例归纳。江华瑶族长鼓舞归入「瑶族长鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下长鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-40",
+    "name": "江华宝镜盘王舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "瑶族盘王舞",
+    "countyIds": [
+      "jianghua"
+    ],
+    "instrument": "长鼓",
+    "summary": "示例归纳。江华宝镜盘王舞归入「瑶族盘王舞」，发生在对应县域的村寨节庆或仪式里。台账先记下长鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-41",
+    "name": "江华水口长鼓舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "瑶族长鼓舞",
+    "countyIds": [
+      "jianghua"
+    ],
+    "instrument": "长鼓",
+    "summary": "示例归纳。江华水口长鼓舞归入「瑶族长鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下长鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-42",
+    "name": "江永勾蓝瑶族长鼓舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "瑶族长鼓舞",
+    "countyIds": [
+      "jiangyong"
+    ],
+    "instrument": "长鼓",
+    "summary": "示例归纳。江永勾蓝瑶族长鼓舞归入「瑶族长鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下长鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-43",
+    "name": "江永兰溪盘王舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "瑶族盘王舞",
+    "countyIds": [
+      "jiangyong"
+    ],
+    "instrument": "长鼓",
+    "summary": "示例归纳。江永兰溪盘王舞归入「瑶族盘王舞」，发生在对应县域的村寨节庆或仪式里。台账先记下长鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-44",
+    "name": "隆回花瑶呜哇歌舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "花瑶呜哇山歌",
+    "countyIds": [
+      "longhui"
+    ],
+    "instrument": "歌声与踏步",
+    "summary": "示例归纳。隆回花瑶呜哇歌舞归入「花瑶呜哇山歌」，发生在对应县域的村寨节庆或仪式里。台账先记下歌声与踏步、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-45",
+    "name": "隆回虎形山讨僚饭歌舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "花瑶讨僚饭",
+    "countyIds": [
+      "longhui"
+    ],
+    "instrument": "歌声与踏步",
+    "summary": "示例归纳。隆回虎形山讨僚饭歌舞归入「花瑶讨僚饭」，发生在对应县域的村寨节庆或仪式里。台账先记下歌声与踏步、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-46",
+    "name": "江华大圩长鼓舞",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "parentGenre": "瑶族长鼓舞",
+    "countyIds": [
+      "jianghua"
+    ],
+    "instrument": "长鼓",
+    "summary": "示例归纳。江华大圩长鼓舞归入「瑶族长鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下长鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-47",
+    "name": "桑植白族仗鼓舞",
+    "sample": true,
+    "ethnicGroupId": "bai",
+    "parentGenre": "白族仗鼓舞",
+    "countyIds": [
+      "sangzhi"
+    ],
+    "instrument": "仗鼓",
+    "summary": "示例归纳。桑植白族仗鼓舞归入「白族仗鼓舞」，发生在对应县域的村寨节庆或仪式里。台账先记下仗鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-48",
+    "name": "桑植九子鞭",
+    "sample": true,
+    "ethnicGroupId": "bai",
+    "parentGenre": "白族九子鞭",
+    "countyIds": [
+      "sangzhi"
+    ],
+    "instrument": "九子鞭",
+    "summary": "示例归纳。桑植九子鞭归入「白族九子鞭」，发生在对应县域的村寨节庆或仪式里。台账先记下九子鞭、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-49",
+    "name": "桑植霸王鞭",
+    "sample": true,
+    "ethnicGroupId": "bai",
+    "parentGenre": "白族霸王鞭",
+    "countyIds": [
+      "sangzhi"
+    ],
+    "instrument": "霸王鞭",
+    "summary": "示例归纳。桑植霸王鞭归入「白族霸王鞭」，发生在对应县域的村寨节庆或仪式里。台账先记下霸王鞭、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-50",
+    "name": "桑植游神舞",
+    "sample": true,
+    "ethnicGroupId": "bai",
+    "parentGenre": "白族游神",
+    "countyIds": [
+      "sangzhi"
+    ],
+    "instrument": "锣鼓",
+    "summary": "示例归纳。桑植游神舞归入「白族游神」，发生在对应县域的村寨节庆或仪式里。台账先记下锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-51",
+    "name": "安化梅山傩舞",
+    "sample": true,
+    "ethnicGroupId": "han",
+    "parentGenre": "梅山傩舞",
+    "countyIds": [
+      "anhua"
+    ],
+    "instrument": "傩面与锣",
+    "summary": "示例归纳。安化梅山傩舞归入「梅山傩舞」，发生在对应县域的村寨节庆或仪式里。台账先记下傩面与锣、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-52",
+    "name": "安化唐家观狩猎祭舞",
+    "sample": true,
+    "ethnicGroupId": "han",
+    "parentGenre": "梅山祭祀舞",
+    "countyIds": [
+      "anhua"
+    ],
+    "instrument": "法器",
+    "summary": "示例归纳。安化唐家观狩猎祭舞归入「梅山祭祀舞」，发生在对应县域的村寨节庆或仪式里。台账先记下法器、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-53",
+    "name": "汝城香火龙",
+    "sample": true,
+    "ethnicGroupId": "han",
+    "parentGenre": "汝城香火龙",
+    "countyIds": [
+      "rucheng"
+    ],
+    "instrument": "龙灯与锣鼓",
+    "summary": "示例归纳。汝城香火龙归入「汝城香火龙」，发生在对应县域的村寨节庆或仪式里。台账先记下龙灯与锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  },
+  {
+    "id": "d-54",
+    "name": "汝城南洞香火龙",
+    "sample": true,
+    "ethnicGroupId": "han",
+    "parentGenre": "汝城香火龙",
+    "countyIds": [
+      "rucheng"
+    ],
+    "instrument": "龙灯与锣鼓",
+    "summary": "示例归纳。汝城南洞香火龙归入「汝城香火龙」，发生在对应县域的村寨节庆或仪式里。台账先记下龙灯与锣鼓、步伐和举行场合，正式舞蹈志稿可以整段替换这段话。"
+  }
+]

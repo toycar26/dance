@@ -1,0 +1,68 @@
+[
+  {
+    "id": "community-01",
+    "title": "岳麓鼓圈",
+    "sample": true,
+    "place": "长沙市岳麓区社区点（示例）",
+    "story": "示例。周末在社区活动室教一小节苗鼓，家长和孩子同一圈。不对外宣称已与某一居委会签约。",
+    "mediaIds": [
+      "med-community-01-img",
+      "med-community-01-vid"
+    ]
+  },
+  {
+    "id": "community-02",
+    "title": "乾州夜校",
+    "sample": true,
+    "place": "吉首市乾州街道社区点（示例）",
+    "story": "示例。晚上八点的短课，居民跳自己的鼓，工作坊只负责记录和借鼓。",
+    "mediaIds": [
+      "med-community-02-img",
+      "med-community-02-vid"
+    ]
+  },
+  {
+    "id": "community-03",
+    "title": "鹤城多耶角",
+    "sample": true,
+    "place": "怀化市鹤城区社区点（示例）",
+    "story": "示例。把通道、会同学来的多耶步伐放进社区广场，歌曲用简谱，不替代侗寨夜场。",
+    "mediaIds": [
+      "med-community-03-img",
+      "med-community-03-vid"
+    ]
+  },
+  {
+    "id": "community-04",
+    "title": "大祥美育站",
+    "sample": true,
+    "place": "邵阳市大祥区社区点（示例）",
+    "story": "示例。城步、隆回的学员回城之后的练习点，花瑶与苗鼓分晚上。",
+    "mediaIds": [
+      "med-community-04-img",
+      "med-community-04-vid"
+    ]
+  },
+  {
+    "id": "community-05",
+    "title": "冷水滩长鼓课",
+    "sample": true,
+    "place": "永州市冷水滩区社区点（示例）",
+    "story": "示例。面向在城工作的江华、江永籍居民，长鼓课先学握鼓。",
+    "mediaIds": [
+      "med-community-05-img",
+      "med-community-05-vid"
+    ]
+  },
+  {
+    "id": "community-06",
+    "title": "永定仗鼓角",
+    "sample": true,
+    "place": "张家界市永定区社区点（示例）",
+    "story": "示例。桑植籍居民的仗鼓练习，九子鞭因为场地窄，只做分解动作。",
+    "mediaIds": [
+      "med-community-06-img",
+      "med-community-06-vid"
+    ]
+  }
+]

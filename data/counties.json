@@ -1,0 +1,270 @@
+[
+  {
+    "id": "fenghuang",
+    "name": "凤凰县",
+    "mapName": "凤凰县",
+    "adcode": 433123,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "reason": "示例。腊尔山台地的苗族鼓舞、接龙与跳香仍跟着年节发生。",
+    "sample": true
+  },
+  {
+    "id": "huayuan",
+    "name": "花垣县",
+    "mapName": "花垣县",
+    "adcode": 433124,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "reason": "示例。十八洞一带的猴儿鼓、四面鼓是苗族鼓舞的核心田野区。",
+    "sample": true
+  },
+  {
+    "id": "jishou",
+    "name": "吉首市",
+    "mapName": "吉首市",
+    "adcode": 433101,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "miao",
+      "tujia"
+    ],
+    "reason": "示例。德夯、矮寨保留苗鼓展演，坪朗、丹青则更靠近土家舍巴。",
+    "sample": true
+  },
+  {
+    "id": "luxi",
+    "name": "泸溪县",
+    "mapName": "泸溪县",
+    "adcode": 433122,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "reason": "示例。浦市、踏虎一线仍能访到苗鼓与山乡节庆舞蹈。",
+    "sample": true
+  },
+  {
+    "id": "baojing",
+    "name": "保靖县",
+    "mapName": "保靖县",
+    "adcode": 433125,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "miao",
+      "tujia"
+    ],
+    "reason": "示例。吕洞苗鼓与碗米坡土家铜铃在同一县里分开记录。",
+    "sample": true
+  },
+  {
+    "id": "guzhang",
+    "name": "古丈县",
+    "mapName": "古丈县",
+    "adcode": 433126,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "tujia"
+    ],
+    "reason": "示例。默戎、高峰一带的摆手与铜铃还进摆手堂。",
+    "sample": true
+  },
+  {
+    "id": "yongshun",
+    "name": "永顺县",
+    "mapName": "永顺县",
+    "adcode": 433127,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "tujia"
+    ],
+    "reason": "示例。老司城、双凤是土家族摆手舞不能绕开的村落带。",
+    "sample": true
+  },
+  {
+    "id": "longshan",
+    "name": "龙山县",
+    "mapName": "龙山县",
+    "adcode": 433130,
+    "prefecture": "湘西土家族苗族自治州",
+    "ethnicGroupIds": [
+      "tujia"
+    ],
+    "reason": "示例。捞车、农车的毛古斯仍与舍巴日连在一起。",
+    "sample": true
+  },
+  {
+    "id": "tongdao",
+    "name": "通道侗族自治县",
+    "mapName": "通道侗族自治县",
+    "adcode": 431230,
+    "prefecture": "怀化市",
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "reason": "示例。皇都、坪坦的芦笙与多耶是侗族舞蹈的活态样本。",
+    "sample": true
+  },
+  {
+    "id": "jingzhou",
+    "name": "靖州苗族侗族自治县",
+    "mapName": "靖州苗族侗族自治县",
+    "adcode": 431229,
+    "prefecture": "怀化市",
+    "ethnicGroupIds": [
+      "miao",
+      "dong"
+    ],
+    "reason": "示例。地笋苗族歌鼟踏歌与藕团侗族芦笙同县并存。",
+    "sample": true
+  },
+  {
+    "id": "zhijiang",
+    "name": "芷江侗族自治县",
+    "mapName": "芷江侗族自治县",
+    "adcode": 431228,
+    "prefecture": "怀化市",
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "reason": "示例。侗乡芦笙与节庆舞队仍在乡镇出场。",
+    "sample": true
+  },
+  {
+    "id": "xinhuang",
+    "name": "新晃侗族自治县",
+    "mapName": "新晃侗族自治县",
+    "adcode": 431227,
+    "prefecture": "怀化市",
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "reason": "示例。凉伞多耶与贡溪拦路舞是两种不同的进寨方式。",
+    "sample": true
+  },
+  {
+    "id": "huitong",
+    "name": "会同县",
+    "mapName": "会同县",
+    "adcode": 431225,
+    "prefecture": "怀化市",
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "reason": "示例。高椅古村把侗族哆耶留在宗族节庆里。",
+    "sample": true
+  },
+  {
+    "id": "mayang",
+    "name": "麻阳苗族自治县",
+    "mapName": "麻阳苗族自治县",
+    "adcode": 431226,
+    "prefecture": "怀化市",
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "reason": "示例。盘瓠祭与苗族花鼓是县域里两条舞蹈主线。",
+    "sample": true
+  },
+  {
+    "id": "chengbu",
+    "name": "城步苗族自治县",
+    "mapName": "城步苗族自治县",
+    "adcode": 430529,
+    "prefecture": "邵阳市",
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "reason": "示例。长安营、南山一线能访到苗族吊龙与鼓舞。",
+    "sample": true
+  },
+  {
+    "id": "suining",
+    "name": "绥宁县",
+    "mapName": "绥宁县",
+    "adcode": 430527,
+    "prefecture": "邵阳市",
+    "ethnicGroupIds": [
+      "miao",
+      "dong"
+    ],
+    "reason": "示例。苗族芦笙与黄桑侗族哆耶交叉分布，分村记录。",
+    "sample": true
+  },
+  {
+    "id": "jianghua",
+    "name": "江华瑶族自治县",
+    "mapName": "江华瑶族自治县",
+    "adcode": 431129,
+    "prefecture": "永州市",
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "reason": "示例。瑶族长鼓舞的村寨传授与盘王节仪式都还在。",
+    "sample": true
+  },
+  {
+    "id": "jiangyong",
+    "name": "江永县",
+    "mapName": "江永县",
+    "adcode": 431125,
+    "prefecture": "永州市",
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "reason": "示例。勾蓝、兰溪等瑶寨保留长鼓与盘王舞的地方路径。",
+    "sample": true
+  },
+  {
+    "id": "sangzhi",
+    "name": "桑植县",
+    "mapName": "桑植县",
+    "adcode": 430822,
+    "prefecture": "张家界市",
+    "ethnicGroupIds": [
+      "bai"
+    ],
+    "reason": "示例。芙蓉桥一带白族仗鼓舞、九子鞭、霸王鞭常常同场。",
+    "sample": true
+  },
+  {
+    "id": "rucheng",
+    "name": "汝城县",
+    "mapName": "汝城县",
+    "adcode": 431026,
+    "prefecture": "郴州市",
+    "ethnicGroupIds": [
+      "han"
+    ],
+    "reason": "示例。香火龙是湘南汉族社火里身体技术最完整的一种。",
+    "sample": true
+  },
+  {
+    "id": "anhua",
+    "name": "安化县",
+    "mapName": "安化县",
+    "adcode": 430923,
+    "prefecture": "益阳市",
+    "ethnicGroupIds": [
+      "han"
+    ],
+    "reason": "示例。梅山傩舞与狩猎祭舞留在高城、唐家观一线。",
+    "sample": true
+  },
+  {
+    "id": "longhui",
+    "name": "隆回县",
+    "mapName": "隆回县",
+    "adcode": 430524,
+    "prefecture": "邵阳市",
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "reason": "示例。虎形山花瑶呜哇是歌舞一体，步伐和歌声要一起记。",
+    "sample": true
+  }
+]
