@@ -12,16 +12,12 @@ export function Panel({
   className?: string;
 }) {
   return (
-    <section className={`panel ${className}`.trim()}>
-      <i className="corner c1" />
-      <i className="corner c2" />
-      <i className="corner c3" />
-      <i className="corner c4" />
-      <header className="panel-hd">
+    <section className={`region ${className}`.trim()}>
+      <header className="region-hd">
         <h2>{title}</h2>
-        {extra ? <div className="panel-extra">{extra}</div> : null}
+        {extra ? <div className="region-extra">{extra}</div> : null}
       </header>
-      <div className="panel-bd">{children}</div>
+      <div className="region-bd">{children}</div>
     </section>
   );
 }

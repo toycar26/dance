@@ -13,6 +13,7 @@ import {
   keyCountyNames,
   publishedStats,
   selectionBasis,
+  site,
   villages,
 } from "../lib/catalog";
 
@@ -171,6 +172,10 @@ export function HeritagePage() {
         </Panel>
       </div>
       <div className="heritage-stats">
+        <div className="mark">
+          <strong>{site.name}</strong>
+          <em>{site.campaign}</em>
+        </div>
         <StatStrip items={publishedStats.heritage} />
       </div>
       <Panel
@@ -189,7 +194,7 @@ export function HeritagePage() {
               {group.name}
             </span>
           ))}
-          <span className="legend-note">亮面为当前筛选涉及的重点县域</span>
+          <span className="legend-note">县界立起，光从侧面来。亮的是当前筛选里的重点县域。</span>
         </div>
         <HunanMap
           villages={mapVillages}
