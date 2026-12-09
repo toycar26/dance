@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import { createPortal } from "react-dom";
 import { MediaRow } from "./MediaSlot";
 import { SampleBadge } from "./Panel";
 import {
@@ -41,7 +40,7 @@ export function VillageDrawer({
     return person ? [person] : [];
   });
 
-  return createPortal(
+  return (
     <aside className="drawer" role="dialog" aria-labelledby="drawer-title" data-testid="village-drawer">
       <header className="drawer-hd">
         <div>
@@ -94,7 +93,6 @@ export function VillageDrawer({
         </div>
       </div>
       <span className="sr-only">媒体条目 {mediaFor(village.fieldwork.mediaIds).length}</span>
-    </aside>,
-    document.body,
+    </aside>
   );
 }

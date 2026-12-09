@@ -5482,6 +5482,16 @@
       "slot": "video"
     },
     {
+      "id": "med-work-19-vid",
+      "kind": "video",
+      "src": "/media/works/work-19/main.mp4",
+      "caption": "原创作品《过山谣》乙组成片，时长 6 分 50 秒。源文件标注 10 月 26 日。",
+      "sample": false,
+      "refType": "work",
+      "refId": "work-19",
+      "slot": "video"
+    },
+    {
       "id": "med-rep-01-img",
       "kind": "image",
       "src": "/media/repertoire/rep-01/01.jpg",

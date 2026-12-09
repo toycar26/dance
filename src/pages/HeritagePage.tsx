@@ -1,8 +1,14 @@
-import { useEffect, useMemo, useState } from "react";
-import { HunanMap, type MapVillage } from "../components/HunanMap";
-import { Panel, SampleBadge } from "../components/Panel";
-import { StatStrip } from "../components/StatStrip";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { gsap } from "gsap";
+import { headerSeen, markHeaderSeen, useConfigStore } from "../stores";
+import AutoFit from "../components/AutoFit";
 import { VillageDrawer } from "../components/VillageDrawer";
+import useMoveTo from "../hooks/useMoveTo";
+import MapView from "../map/MapView";
+import type { VillageMark } from "../map/Villages";
+import Header from "../panel/Header";
+import { AnimatedCapsule, Dock, DockIcon, Rail, RailButton, SelectionMark, icons } from "../panel/dock";
 import {
   counties,
   countyById,
@@ -10,23 +16,84 @@ import {
   ethnicById,
   ethnicGroups,
   inheritors,
-  keyCountyNames,
-  publishedStats,
   selectionBasis,
-  site,
+  publishedStats,
+  villageById,
   villages,
 } from "../lib/catalog";
+
+function RollingNumber({ value }: { value: string }) {
+  const ref = useRef<HTMLElement>(null);
+
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const matched = value.match(/^(\d+(?:\.\d+)?)(.*)$/);
+    if (!matched || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      el.textContent = value;
+      return;
+    }
+    const target = Number(matched[1]);
+    const tail = matched[2];
+    const proxy = { n: 0 };
+    el.textContent = `0${tail}`;
+    const tween = gsap.to(proxy, {
+      n: target,
+      duration: 1.15,
+      ease: "power2.out",
+      paused: true,
+      onUpdate: () => {
+        el.textContent = `${Math.round(proxy.n)}${tail}`;
+      },
+    });
+    const start = () => tween.restart();
+    if (useConfigStore.getState().mapPlayComplete) start();
+    const un = useConfigStore.subscribe(
+      (s) => s.mapPlayComplete,
+      (done) => {
+        if (done) start();
+      },
+    );
+    return () => {
+      un();
+      tween.kill();
+    };
+  }, [value]);
+
+  return <strong ref={ref}>0</strong>;
+}
+
+type CapsuleId = "intro" | "villages" | "dances" | "people";
+
+const railItems: { id: CapsuleId; label: string; icon: string }[] = [
+  { id: "intro", label: "工作坊简介", icon: icons.intro },
+  { id: "villages", label: "古村落", icon: icons.village },
+  { id: "dances", label: "核心舞种", icon: icons.dance },
+  { id: "people", label: "老艺人传承人", icon: icons.people },
+];
 
 export function HeritagePage() {
   const [ethnicId, setEthnicId] = useState("all");
   const [query, setQuery] = useState("");
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [resetToken, setResetToken] = useState(0);
+  const [capsule, setCapsule] = useState<CapsuleId | null>("intro");
+  const [villageReady, setVillageReady] = useState(false);
   const needle = query.trim();
+  const top = useMoveTo("toBottom", 0.6, 0, !headerSeen);
+  const side = useMoveTo("toRight", 0.8, 0.4);
 
   useEffect(() => {
     document.title = "非遗传承 · 鼓舞潇湘";
   }, []);
+
+  useEffect(() => {
+    if (capsule !== "villages") {
+      setVillageReady(false);
+      return;
+    }
+    const frame = requestAnimationFrame(() => setVillageReady(true));
+    return () => cancelAnimationFrame(frame);
+  }, [capsule]);
 
   const filtered = useMemo(
     () =>
@@ -43,222 +110,285 @@ export function HeritagePage() {
     [ethnicId, needle],
   );
 
-  const activeIds = useMemo(() => new Set(filtered.map((village) => village.id)), [filtered]);
-
-  const mapVillages = useMemo<MapVillage[]>(
-    () =>
-      villages.map((village) => ({
-        id: village.id,
-        name: village.name,
-        lng: village.lng,
-        lat: village.lat,
-        color: ethnicById.get(village.ethnicGroupId)?.color ?? "#7ad7ff",
-        countyName: countyById.get(village.countyId)?.name ?? "",
-        ethnicName: ethnicById.get(village.ethnicGroupId)?.name ?? "",
-        featured: village.featured,
-        active: activeIds.has(village.id),
-      })),
-    [activeIds],
-  );
-
-  const litCountyNames = useMemo(
-    () => counties.filter((county) => filtered.some((village) => village.countyId === county.id)).map((county) => county.mapName),
-    [filtered],
-  );
-
-  const visibleDances = danceTypes.filter((dance) => ethnicId === "all" || dance.ethnicGroupId === ethnicId);
-  const visiblePeople = inheritors.filter((person) => ethnicId === "all" || person.ethnicGroupId === ethnicId);
+  const grouped = useMemo(() => {
+    const byCounty = new Map<string, typeof filtered>();
+    for (const village of filtered) {
+      const list = byCounty.get(village.countyId);
+      if (list) list.push(village);
+      else byCounty.set(village.countyId, [village]);
+    }
+    return counties.flatMap((county) => {
+      const rows = byCounty.get(county.id);
+      return rows?.length ? [{ county, rows }] : [];
+    });
+  }, [filtered]);
 
   useEffect(() => {
     if (!selectedId) return;
+    if (!filtered.some((village) => village.id === selectedId)) setSelectedId(null);
+  }, [filtered, selectedId]);
+
+  const pillarMarks = useMemo<VillageMark[]>(() => {
+    const source = selectedId ? villages.filter((village) => village.id === selectedId) : filtered;
+    return source.flatMap((village) => {
+      if (!village.fieldwork.visitedAt) return [];
+      const county = countyById.get(village.countyId);
+      const ethnic = ethnicById.get(village.ethnicGroupId);
+      return [
+        {
+          id: village.id,
+          name: village.name,
+          lng: village.lng,
+          lat: village.lat,
+          prefecture: county?.prefecture ?? "",
+          countyName: county?.name ?? "",
+          ethnicName: ethnic?.name ?? "",
+          visitedAt: village.fieldwork.visitedAt,
+        },
+      ];
+    });
+  }, [filtered, selectedId]);
+
+  const visibleDances = danceTypes.filter((dance) => ethnicId === "all" || dance.ethnicGroupId === ethnicId);
+  const visiblePeople = inheritors.filter((person) => ethnicId === "all" || person.ethnicGroupId === ethnicId);
+  const status = selectedId
+    ? `已选${villageById.get(selectedId)?.name ?? "村落"}，其余村落光柱已隐藏`
+    : ethnicId !== "all" || needle
+      ? `筛选保留 ${pillarMarks.length} 座村落光柱，其余已隐藏`
+      : `到访村落 ${pillarMarks.length} 座，光柱略低于所在市州`;
+
+  useEffect(() => {
+    if (!selectedId || capsule !== "villages") return;
     document.getElementById(`village-${selectedId}`)?.scrollIntoView({ block: "nearest" });
-  }, [selectedId]);
+  }, [capsule, selectedId]);
+
+  useEffect(() => {
+    const play = () => {
+      if (!headerSeen) {
+        top.restart();
+        markHeaderSeen();
+      }
+      side.restart();
+    };
+    if (useConfigStore.getState().mapPlayComplete) play();
+    const fallback = window.setTimeout(() => {
+      const header = document.querySelector("header");
+      if (!header || getComputedStyle(header).visibility === "hidden") play();
+    }, 3200);
+    const unPlay = useConfigStore.subscribe(
+      (s) => s.mapPlayComplete,
+      (done) => {
+        if (done) play();
+      },
+    );
+    const unMode = useConfigStore.subscribe(
+      (s) => s.mode,
+      (open) => {
+        if (open) side.restart();
+        else side.reverse();
+      },
+    );
+    return () => {
+      window.clearTimeout(fallback);
+      unPlay();
+      unMode();
+    };
+  }, [side, top]);
 
   return (
-    <div className="heritage">
-      <h1 className="sr-only">非遗传承</h1>
-      <div className="heritage-left">
-        <Panel title={selectionBasis.title} extra={<SampleBadge on={selectionBasis.sample} />}>
-          <div className="criteria">
-            {selectionBasis.criteria.map((item) => (
-              <article key={item.title}>
-                <strong>{item.title}</strong>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-          {selectionBasis.paragraphs.map((paragraph) => (
-            <p key={paragraph} className="copy">
-              {paragraph}
-            </p>
-          ))}
-        </Panel>
-        <Panel
-          title="古村落名录"
-          extra={
-            <span>
-              {filtered.length} / {villages.length}
-            </span>
-          }
-        >
-          <div className="filters">
-            <div className="chips" role="group" aria-label="族群筛选">
-              <button
+    <>
+      <MapView marks={pillarMarks} onSelect={setSelectedId} />
+      <AutoFit>
+        <Header ref={top.ref} tools />
+        <Dock ref={side.ref}>
+          <Rail aria-label="侧栏">
+            <SelectionMark active={capsule} />
+            {railItems.map((item) => (
+              <RailButton
+                key={item.id}
                 type="button"
-                className="chip"
-                aria-pressed={ethnicId === "all"}
-                data-testid="ethnic-all"
-                onClick={() => setEthnicId("all")}
+                data-rail={item.id}
+                $active={capsule === item.id}
+                title={item.label}
+                aria-pressed={capsule === item.id}
+                onMouseDown={(event) => event.preventDefault()}
+                onClick={() => setCapsule((current) => (current === item.id ? null : item.id))}
               >
-                全部
-              </button>
-              {ethnicGroups.map((group) => (
-                <button
-                  key={group.id}
-                  type="button"
-                  className="chip"
-                  aria-pressed={ethnicId === group.id}
-                  data-testid={`ethnic-${group.id}`}
-                  onClick={() => setEthnicId(group.id)}
-                >
-                  <i className="dot" style={{ background: group.color }} />
-                  {group.name}
-                </button>
-              ))}
-            </div>
-            <input
-              className="search"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="搜索村落、县域"
-              aria-label="搜索村落"
-            />
-          </div>
-          <div className="village-list" data-testid="village-list">
-            {counties.map((county) => {
-              const rows = filtered.filter((village) => village.countyId === county.id);
-              if (!rows.length) return null;
-              return (
-                <div key={county.id}>
-                  <div className="county-label" title={county.reason}>
-                    {county.name}
-                    <span>{county.prefecture}</span>
-                  </div>
-                  {rows.map((village) => {
-                    const ethnic = ethnicById.get(village.ethnicGroupId);
+                <DockIcon d={item.icon} />
+                <span>{item.label}</span>
+              </RailButton>
+            ))}
+          </Rail>
+          {capsule ? (
+            <AnimatedCapsule
+              id={capsule}
+              title={railItems.find((item) => item.id === capsule)?.label ?? ""}
+              lock={capsule === "villages"}
+            >
+              {capsule === "intro" ? (
+                <div className="narrow-copy">
+                <p className="copy rise">{selectionBasis.paragraphs[0]}</p>
+                <div className="criteria">
+                  {selectionBasis.criteria.map((item) => (
+                    <article key={item.title} className="rise">
+                      <strong>{item.title}</strong>
+                      <p>{item.text}</p>
+                    </article>
+                  ))}
+                </div>
+                <div className="figures">
+                  {publishedStats.heritage.map((item) => {
+                    const body = (
+                      <>
+                        <RollingNumber value={item.value} />
+                        <span>{item.unit}</span>
+                      </>
+                    );
+                    if (item.href) {
+                      return (
+                        <Link key={item.id} className="figure rise" to={item.href} data-testid={`stat-${item.id}`}>
+                          {body}
+                        </Link>
+                      );
+                    }
                     return (
-                      <button
-                        key={village.id}
-                        id={`village-${village.id}`}
-                        type="button"
-                        className={village.id === selectedId ? "vrow active" : "vrow"}
-                        data-testid={`village-${village.id}`}
-                        onClick={() => setSelectedId(village.id)}
-                      >
-                        <span className="vname">
-                          {village.name}
-                          {village.featured ? <i>重点</i> : null}
-                          {village.sample ? <i className="mini">示例</i> : null}
-                        </span>
-                        <em style={{ color: ethnic?.color }}>{ethnic?.name}</em>
-                      </button>
+                      <div key={item.id} className="figure rise" data-testid={`stat-${item.id}`}>
+                        {body}
+                      </div>
                     );
                   })}
                 </div>
-              );
-            })}
-            {filtered.length === 0 ? <p className="empty">没有符合条件的村落。</p> : null}
-          </div>
-        </Panel>
-      </div>
-      <div className="heritage-stats">
-        <div className="mark">
-          <strong>{site.name}</strong>
-          <em>{site.campaign}</em>
-        </div>
-        <StatStrip items={publishedStats.heritage} />
-      </div>
-      <Panel
-        className="heritage-map map-panel"
-        title="湖南田野点位"
-        extra={
-          <button type="button" className="text-btn" onClick={() => setResetToken((value) => value + 1)}>
-            复位
-          </button>
-        }
-      >
-        <div className="map-legend" aria-hidden="true">
-          {ethnicGroups.map((group) => (
-            <span key={group.id}>
-              <i className="dot" style={{ background: group.color }} />
-              {group.name}
-            </span>
-          ))}
-          <span className="legend-note">县界立起，光从侧面来。亮的是当前筛选里的重点县域。</span>
-        </div>
-        <HunanMap
-          villages={mapVillages}
-          keyCountyNames={keyCountyNames}
-          litCountyNames={litCountyNames}
-          selectedId={selectedId}
-          onSelect={setSelectedId}
-          resetToken={resetToken}
-        />
-        <p className="map-status" data-testid="map-status">
-          地图点亮 {filtered.length} 座{ethnicId === "all" && !needle ? "" : "，其余变暗"} · 名录 {filtered.length} 座
-        </p>
-        <p className="map-credit">底图为湖南省县级区划，来源 DataV GeoAtlas，已做简化。点位是县域内示例坐标。</p>
-      </Panel>
-      <div className="heritage-right">
-        <Panel
-          title="核心舞种"
-          extra={
-            <span>
-              {visibleDances.length} / {danceTypes.length}
-            </span>
-          }
-        >
-          <ul className="side-list">
-            {visibleDances.map((dance) => {
-              const ethnic = ethnicById.get(dance.ethnicGroupId);
-              const countyNames = dance.countyIds.map((id) => countyById.get(id)?.name ?? id).join("、");
-              return (
-                <li key={dance.id}>
-                  <strong>{dance.name}</strong>
-                  <span>
-                    <i className="dot" style={{ background: ethnic?.color }} />
-                    {ethnic?.name} · {dance.parentGenre} · {countyNames}
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        </Panel>
-        <Panel title="传承人" extra={<span>台账 {visiblePeople.length}</span>}>
-          <p className="panel-note">公布口径 200+。下面是已录入的示例人物，不是在册名录。</p>
-          <ul className="side-list">
-            {visiblePeople.map((person) => {
-              const ethnic = ethnicById.get(person.ethnicGroupId);
-              const village = villages.find((item) => item.id === person.villageId);
-              return (
-                <li key={person.id}>
-                  <button type="button" className="person-btn" onClick={() => setSelectedId(person.villageId)}>
-                    <strong>
-                      {person.name}
-                      <i className="mini">示例</i>
-                    </strong>
-                    <span>
-                      <i className="dot" style={{ background: ethnic?.color }} />
-                      {person.title} · {village?.name}
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </Panel>
-      </div>
-      <VillageDrawer villageId={selectedId} onClose={() => setSelectedId(null)} />
-    </div>
+                </div>
+              ) : null}
+              {capsule === "villages" ? (
+                <>
+                <div className="filters rise">
+                  <div className="chips" role="group" aria-label="族群筛选">
+                    <button
+                      type="button"
+                      className="chip"
+                      aria-pressed={ethnicId === "all"}
+                      data-testid="ethnic-all"
+                      onClick={() => {
+                        setEthnicId("all");
+                        setSelectedId(null);
+                      }}
+                    >
+                      全部
+                    </button>
+                    {ethnicGroups.map((group) => (
+                      <button
+                        key={group.id}
+                        type="button"
+                        className="chip"
+                        aria-pressed={ethnicId === group.id}
+                        data-testid={`ethnic-${group.id}`}
+                        onClick={() => {
+                          setEthnicId(group.id);
+                          setSelectedId(null);
+                        }}
+                      >
+                        <i className="dot" style={{ background: group.color }} />
+                        {group.name}
+                      </button>
+                    ))}
+                  </div>
+                  <input
+                    className="search"
+                    value={query}
+                    onChange={(event) => {
+                      setQuery(event.target.value);
+                      setSelectedId(null);
+                    }}
+                    placeholder="搜索村落、县域"
+                    aria-label="搜索村落"
+                  />
+                </div>
+                <p className="map-status rise" data-testid="map-status">
+                  {status}
+                </p>
+                <div className="village-list" data-testid="village-list">
+                  {villageReady
+                    ? grouped.map(({ county, rows }) => (
+                      <div key={county.id}>
+                        <div className="county-label" title={county.reason}>
+                          {county.name}
+                          <span>{county.prefecture}</span>
+                        </div>
+                        {rows.map((village) => {
+                          const ethnic = ethnicById.get(village.ethnicGroupId);
+                          return (
+                            <button
+                              key={village.id}
+                              id={`village-${village.id}`}
+                              type="button"
+                              className={village.id === selectedId ? "vrow active" : "vrow"}
+                              data-testid={`village-${village.id}`}
+                              onClick={() => setSelectedId(village.id)}
+                            >
+                              <span className="vname">
+                                {village.name}
+                                {village.featured ? <i>重点</i> : null}
+                                {village.sample ? <i className="mini">示例</i> : null}
+                              </span>
+                              <em style={{ color: ethnic?.color }}>{ethnic?.name}</em>
+                            </button>
+                          );
+                        })}
+                      </div>
+                  ))
+                    : null}
+                  {filtered.length === 0 ? <p className="empty rise">没有符合条件的村落。</p> : null}
+                </div>
+                </>
+              ) : null}
+              {capsule === "dances" ? (
+                <ul className="side-list">
+                  {visibleDances.map((dance) => {
+                    const ethnic = ethnicById.get(dance.ethnicGroupId);
+                    const countyNames = dance.countyIds.map((id) => countyById.get(id)?.name ?? id).join("、");
+                    return (
+                      <li key={dance.id} className="rise">
+                        <strong>{dance.name}</strong>
+                        <span>
+                          <i className="dot" style={{ background: ethnic?.color }} />
+                          {ethnic?.name} · {dance.parentGenre} · {countyNames}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              ) : null}
+              {capsule === "people" ? (
+                <>
+                <p className="panel-note rise">公布口径 200+。下面是已录入的示例人物，不是在册名录。</p>
+                <ul className="side-list">
+                  {visiblePeople.map((person) => {
+                    const ethnic = ethnicById.get(person.ethnicGroupId);
+                    const village = villages.find((item) => item.id === person.villageId);
+                    return (
+                      <li key={person.id} className="rise">
+                        <button type="button" className="person-btn" onClick={() => setSelectedId(person.villageId)}>
+                          <strong>
+                            {person.name}
+                            <i className="mini">示例</i>
+                          </strong>
+                          <span>
+                            <i className="dot" style={{ background: ethnic?.color }} />
+                            {person.title} · {village?.name}
+                          </span>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+                </>
+              ) : null}
+            </AnimatedCapsule>
+          ) : null}
+        </Dock>
+        <VillageDrawer villageId={selectedId} onClose={() => setSelectedId(null)} />
+      </AutoFit>
+    </>
   );
 }

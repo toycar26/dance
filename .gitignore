@@ -3,3 +3,8 @@ dist
 .DS_Store
 *.local
 .vite
+server/llm-config.json
+__MACOSX/
+dance/
+原创舞蹈诗《盘瓠的传说》21年10/
+public/media/works/work-19/main.mp4

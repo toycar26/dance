@@ -1,37 +1,25 @@
-import { useEffect, type ReactNode } from "react";
-import { NavLink, useLocation } from "react-router-dom";
-
-const links = [
-  { to: "/", label: "非遗传承", end: true, testId: "nav-heritage" },
-  { to: "/transform", label: "双创转化", end: false, testId: "nav-transform" },
-  { to: "/meiyu", label: "赋能美育", end: false, testId: "nav-meiyu" },
-];
+import { useEffect, useLayoutEffect, type ReactNode } from "react";
+import { useLocation } from "react-router-dom";
+import { FittedHeader } from "../panel/Header";
+import { markHeaderSeen } from "../stores";
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { pathname } = useLocation();
+  const home = pathname === "/";
+
+  useLayoutEffect(() => {
+    if (!home) markHeaderSeen();
+  }, [home]);
 
   useEffect(() => {
-    document.querySelector(".main")?.scrollTo({ top: 0 });
-  }, [pathname]);
+    if (!home) document.querySelector(".main")?.scrollTo({ top: 0 });
+  }, [pathname, home]);
+
+  if (home) return <div className="stage">{children}</div>;
 
   return (
-    <div className="app">
-      <header className="wordnav">
-        <nav aria-label="栏目">
-          {links.map((link) => (
-            <NavLink
-              key={link.to}
-              to={link.to}
-              end={link.end}
-              data-testid={link.testId}
-              className={({ isActive }) => (isActive ? "word active" : "word")}
-            >
-              {link.label}
-              <i />
-            </NavLink>
-          ))}
-        </nav>
-      </header>
+    <div className="stage sub">
+      <FittedHeader />
       <main className="main">{children}</main>
     </div>
   );

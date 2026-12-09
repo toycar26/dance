@@ -392,5 +392,25 @@
       "med-work-18-img",
       "med-work-18-vid"
     ]
+  },
+  {
+    "id": "work-19",
+    "title": "过山谣",
+    "sample": false,
+    "year": 2026,
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "countyIds": [
+      "jianghua"
+    ],
+    "danceTypeIds": [
+      "d-39"
+    ],
+    "durationMin": 7,
+    "synopsis": "瑶族原创，这一条是乙组成片。过山瑶世代翻山迁徙，把路程、盘王和长鼓留在歌谣里。作品以此为题，收成一章可以完整观看的舞台舞蹈。片长 6 分 50 秒，源文件标注 10 月 26 日。台账暂挂江华瑶族长鼓舞；演职员、舞美和更细的段落说明还可以补。",
+    "mediaIds": [
+      "med-work-19-vid"
+    ]
   }
 ]

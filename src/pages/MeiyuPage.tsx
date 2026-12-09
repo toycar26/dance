@@ -1,8 +1,8 @@
-import { useEffect } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { scrollMainToHash } from "../lib/scroll";
-import { MediaRow } from "../components/MediaSlot";
-import { SampleBadge } from "../components/Panel";
+import { CatalogDetail } from "../components/CatalogDetail";
+import { GlassFolderCard } from "../components/GlassFolderCard";
 import { campuses, communities, mountainSites, site } from "../lib/catalog";
 import type { PlaceStory } from "../types";
 
@@ -30,8 +30,13 @@ const sections: { id: string; title: string; intro: string; items: PlaceStory[];
   },
 ];
 
+type PlaceDetail = PlaceStory & { section: string };
+
 export function MeiyuPage() {
   const { hash } = useLocation();
+  const [detail, setDetail] = useState<PlaceDetail | null>(null);
+  const sourceRef = useRef<HTMLElement | null>(null);
+  const closeDetail = useCallback(() => setDetail(null), []);
 
   useEffect(() => {
     document.title = "赋能美育 · 鼓舞潇湘";
@@ -60,19 +65,33 @@ export function MeiyuPage() {
             {section.intro} 当前台账 {section.items.length} 条。
           </p>
           <div className="cards">
-            {section.items.map((item) => (
-              <article key={item.id} className="card">
-                <MediaRow ids={item.mediaIds} compact />
-                <h3>
-                  <SampleBadge on={item.sample} /> {item.title}
-                </h3>
-                <p className="meta">{item.place}</p>
-                <p>{item.story}</p>
-              </article>
+            {section.items.map((item, index) => (
+              <GlassFolderCard
+                key={item.id}
+                title={item.title}
+                meta={item.place}
+                wash={index + section.title.length}
+                active={detail?.id === item.id}
+                onOpen={(source) => {
+                  sourceRef.current = source;
+                  setDetail({ ...item, section: section.title });
+                }}
+              />
             ))}
           </div>
         </section>
       ))}
+      {detail ? (
+        <CatalogDetail
+          title={detail.title}
+          meta={`${detail.section} · ${detail.place}`}
+          body={detail.story}
+          mediaIds={detail.mediaIds}
+          sample={detail.sample}
+          source={sourceRef.current}
+          onClose={closeDetail}
+        />
+      ) : null}
     </div>
   );
 }
