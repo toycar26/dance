@@ -1,0 +1,90 @@
+[
+  {
+    "id": "course-01",
+    "title": "苗鼓体验课",
+    "sample": true,
+    "hours": "3 学时",
+    "synopsis": "示例课程。社区和校园都能上的击鼓入门，不要求自备鼓。",
+    "mediaIds": [
+      "med-course-01-img",
+      "med-course-01-vid"
+    ]
+  },
+  {
+    "id": "course-02",
+    "title": "摆手舞工作坊",
+    "sample": true,
+    "hours": "4 学时",
+    "synopsis": "示例课程。小摆手步伐，并说明摆手堂里什么可以学、什么只观看。",
+    "mediaIds": [
+      "med-course-02-img",
+      "med-course-02-vid"
+    ]
+  },
+  {
+    "id": "course-03",
+    "title": "芦笙节奏课",
+    "sample": true,
+    "hours": "3 学时",
+    "synopsis": "示例课程。用简易芦笙或替代乐器建立踩堂的基本节奏。",
+    "mediaIds": [
+      "med-course-03-img",
+      "med-course-03-vid"
+    ]
+  },
+  {
+    "id": "course-04",
+    "title": "长鼓入门",
+    "sample": true,
+    "hours": "4 学时",
+    "synopsis": "示例课程。盘王长鼓的握鼓，和十二段里适合课堂的前四段。",
+    "mediaIds": [
+      "med-course-04-img",
+      "med-course-04-vid"
+    ]
+  },
+  {
+    "id": "course-05",
+    "title": "美育教师研修",
+    "sample": true,
+    "hours": "16 学时",
+    "synopsis": "示例课程。给在职教师的非遗舞蹈美育课，含一次说课。",
+    "mediaIds": [
+      "med-course-05-img",
+      "med-course-05-vid"
+    ]
+  },
+  {
+    "id": "course-06",
+    "title": "田野方法工作坊",
+    "sample": true,
+    "hours": "8 学时",
+    "synopsis": "示例课程。访谈、拍摄同意、坐标和台账怎么写回 JSON。",
+    "mediaIds": [
+      "med-course-06-img",
+      "med-course-06-vid"
+    ]
+  },
+  {
+    "id": "course-07",
+    "title": "校园舞蹈社团课",
+    "sample": true,
+    "hours": "一学期",
+    "synopsis": "示例课程。周课，后半学期对接一部原创作品的排练。",
+    "mediaIds": [
+      "med-course-07-img",
+      "med-course-07-vid"
+    ]
+  },
+  {
+    "id": "course-08",
+    "title": "支教志愿者培训",
+    "sample": true,
+    "hours": "2 日",
+    "synopsis": "示例课程。行前培训：课程、安全、肖像同意和回访。",
+    "mediaIds": [
+      "med-course-08-img",
+      "med-course-08-vid"
+    ]
+  }
+]

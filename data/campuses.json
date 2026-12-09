@@ -1,0 +1,68 @@
+[
+  {
+    "id": "campus-01",
+    "title": "师范院校美育课",
+    "sample": true,
+    "place": "长沙一所师范院校（示例）",
+    "story": "示例。公共艺术选修里的四周单元。作业是一份课堂设计，不是汇演名次。学校名称待正式协议后再写。",
+    "mediaIds": [
+      "med-campus-01-img",
+      "med-campus-01-vid"
+    ]
+  },
+  {
+    "id": "campus-02",
+    "title": "地方高校工作坊",
+    "sample": true,
+    "place": "吉首一所高校（示例）",
+    "story": "示例。与舞蹈、民族学专业的学生一起做台账校对。示例不代表已经签了合作。",
+    "mediaIds": [
+      "med-campus-02-img",
+      "med-campus-02-vid"
+    ]
+  },
+  {
+    "id": "campus-03",
+    "title": "怀化校园社团",
+    "sample": true,
+    "place": "怀化一所高校的社团（示例）",
+    "story": "示例。社团周课对接合会同、通道的短章，期末在校内小剧场走台。",
+    "mediaIds": [
+      "med-campus-03-img",
+      "med-campus-03-vid"
+    ]
+  },
+  {
+    "id": "campus-04",
+    "title": "邵阳校园读本试课",
+    "sample": true,
+    "place": "邵阳一所高校（示例）",
+    "story": "示例。用《鼓舞进课堂教师用书》的样章给师范生试讲，收集改稿意见。",
+    "mediaIds": [
+      "med-campus-04-img",
+      "med-campus-04-vid"
+    ]
+  },
+  {
+    "id": "campus-05",
+    "title": "州中学美育课",
+    "sample": true,
+    "place": "湘西州一所中学（示例）",
+    "story": "示例。初中美育的四课时：认识鼓、站队、学习同意拍摄、回村询问长辈。",
+    "mediaIds": [
+      "med-campus-05-img",
+      "med-campus-05-vid"
+    ]
+  },
+  {
+    "id": "campus-06",
+    "title": "凤凰县中学兴趣组",
+    "sample": true,
+    "place": "凤凰县一所中学（示例）",
+    "story": "示例。兴趣组只学凤凰苗鼓的基本点，不把学生编排成旅游演出版。",
+    "mediaIds": [
+      "med-campus-06-img",
+      "med-campus-06-vid"
+    ]
+  }
+]

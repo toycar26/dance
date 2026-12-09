@@ -1,0 +1,38 @@
+[
+  {
+    "id": "miao",
+    "name": "苗族",
+    "color": "#3ddeb4",
+    "sample": true
+  },
+  {
+    "id": "tujia",
+    "name": "土家族",
+    "color": "#f0c14a",
+    "sample": true
+  },
+  {
+    "id": "dong",
+    "name": "侗族",
+    "color": "#5eb6ff",
+    "sample": true
+  },
+  {
+    "id": "yao",
+    "name": "瑶族",
+    "color": "#ff8b6a",
+    "sample": true
+  },
+  {
+    "id": "bai",
+    "name": "白族",
+    "color": "#d2a6ff",
+    "sample": true
+  },
+  {
+    "id": "han",
+    "name": "汉族",
+    "color": "#9ad7c8",
+    "sample": true
+  }
+]

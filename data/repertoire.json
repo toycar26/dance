@@ -1,0 +1,506 @@
+[
+  {
+    "id": "rep-01",
+    "title": "苗鼓联奏",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "danceTypeId": "d-01",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把花垣苗族猴儿鼓舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-01-img",
+      "med-rep-01-vid"
+    ]
+  },
+  {
+    "id": "rep-02",
+    "title": "四面鼓·舞台版",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "danceTypeId": "d-02",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把花垣苗族四面鼓压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-02-img",
+      "med-rep-02-vid"
+    ]
+  },
+  {
+    "id": "rep-03",
+    "title": "接龙舞短章",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "danceTypeId": "d-04",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把凤凰苗族接龙舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-03-img",
+      "med-rep-03-vid"
+    ]
+  },
+  {
+    "id": "rep-04",
+    "title": "跳香·课堂版",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "danceTypeId": "d-05",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把凤凰腊尔山跳香压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-04-img",
+      "med-rep-04-vid"
+    ]
+  },
+  {
+    "id": "rep-05",
+    "title": "德夯苗鼓联排",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "jishou",
+    "danceTypeId": "d-06",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把吉首德夯苗鼓压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-05-img",
+      "med-rep-05-vid"
+    ]
+  },
+  {
+    "id": "rep-06",
+    "title": "团圆鼓舞·开场",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "jishou",
+    "danceTypeId": "d-07",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把吉首矮寨团圆鼓舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-06-img",
+      "med-rep-06-vid"
+    ]
+  },
+  {
+    "id": "rep-07",
+    "title": "踏虎鼓点",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "danceTypeId": "d-08",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把泸溪踏虎苗鼓压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-07-img",
+      "med-rep-07-vid"
+    ]
+  },
+  {
+    "id": "rep-08",
+    "title": "吕洞鼓乐",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "danceTypeId": "d-09",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把保靖吕洞鼓舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-08-img",
+      "med-rep-08-vid"
+    ]
+  },
+  {
+    "id": "rep-09",
+    "title": "盘瓠祭·片段",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "danceTypeId": "d-10",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把麻阳盘瓠祭舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-09-img",
+      "med-rep-09-vid"
+    ]
+  },
+  {
+    "id": "rep-10",
+    "title": "麻阳花鼓",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "danceTypeId": "d-11",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把麻阳苗族花鼓压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-10-img",
+      "med-rep-10-vid"
+    ]
+  },
+  {
+    "id": "rep-11",
+    "title": "吊龙入场",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "danceTypeId": "d-12",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把城步苗族吊龙舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-11-img",
+      "med-rep-11-vid"
+    ]
+  },
+  {
+    "id": "rep-12",
+    "title": "长安营鼓阵",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "danceTypeId": "d-13",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把城步长安营鼓舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-12-img",
+      "med-rep-12-vid"
+    ]
+  },
+  {
+    "id": "rep-13",
+    "title": "绥宁芦笙迎宾",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "suining",
+    "danceTypeId": "d-14",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把绥宁苗族芦笙舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-13-img",
+      "med-rep-13-vid"
+    ]
+  },
+  {
+    "id": "rep-14",
+    "title": "地笋踏歌",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "jingzhou",
+    "danceTypeId": "d-15",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把靖州地笋歌鼟踏歌压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-14-img",
+      "med-rep-14-vid"
+    ]
+  },
+  {
+    "id": "rep-15",
+    "title": "浦市鼓乐",
+    "sample": true,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "danceTypeId": "d-16",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把泸溪浦市苗鼓压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-15-img",
+      "med-rep-15-vid"
+    ]
+  },
+  {
+    "id": "rep-16",
+    "title": "双凤摆手·小摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "danceTypeId": "d-17",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把永顺双凤摆手舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-16-img",
+      "med-rep-16-vid"
+    ]
+  },
+  {
+    "id": "rep-17",
+    "title": "司城大摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "danceTypeId": "d-18",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把永顺老司城摆手舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-17-img",
+      "med-rep-17-vid"
+    ]
+  },
+  {
+    "id": "rep-18",
+    "title": "颗砂摆手歌",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "danceTypeId": "d-19",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把永顺颗砂大摆手压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-18-img",
+      "med-rep-18-vid"
+    ]
+  },
+  {
+    "id": "rep-19",
+    "title": "捞车毛古斯·开场",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "danceTypeId": "d-20",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把龙山捞车毛古斯压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-19-img",
+      "med-rep-19-vid"
+    ]
+  },
+  {
+    "id": "rep-20",
+    "title": "农车毛古斯·狩猎段",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "danceTypeId": "d-21",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把龙山农车毛古斯压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-20-img",
+      "med-rep-20-vid"
+    ]
+  },
+  {
+    "id": "rep-21",
+    "title": "靛房摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "danceTypeId": "d-22",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把龙山靛房摆手舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-21-img",
+      "med-rep-21-vid"
+    ]
+  },
+  {
+    "id": "rep-22",
+    "title": "默戎摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "danceTypeId": "d-23",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把古丈默戎摆手舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-22-img",
+      "med-rep-22-vid"
+    ]
+  },
+  {
+    "id": "rep-23",
+    "title": "高峰铜铃",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "danceTypeId": "d-24",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把古丈高峰铜铃舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-23-img",
+      "med-rep-23-vid"
+    ]
+  },
+  {
+    "id": "rep-24",
+    "title": "八宝铜铃",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "baojing",
+    "danceTypeId": "d-25",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把保靖碗米坡八宝铜铃压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-24-img",
+      "med-rep-24-vid"
+    ]
+  },
+  {
+    "id": "rep-25",
+    "title": "丹青舍巴",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "jishou",
+    "danceTypeId": "d-26",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把吉首丹青舍巴舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-25-img",
+      "med-rep-25-vid"
+    ]
+  },
+  {
+    "id": "rep-26",
+    "title": "洗车河摆手",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "danceTypeId": "d-27",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把龙山洗车河摆手舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-26-img",
+      "med-rep-26-vid"
+    ]
+  },
+  {
+    "id": "rep-27",
+    "title": "和平小摆手·校园版",
+    "sample": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "danceTypeId": "d-28",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把永顺和平小摆手压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-27-img",
+      "med-rep-27-vid"
+    ]
+  },
+  {
+    "id": "rep-28",
+    "title": "皇都芦笙踩堂",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "danceTypeId": "d-29",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把通道皇都芦笙舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-28-img",
+      "med-rep-28-vid"
+    ]
+  },
+  {
+    "id": "rep-29",
+    "title": "坪坦多耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "danceTypeId": "d-30",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把通道坪坦多耶压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-29-img",
+      "med-rep-29-vid"
+    ]
+  },
+  {
+    "id": "rep-30",
+    "title": "高椅哆耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "danceTypeId": "d-31",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把会同高椅哆耶压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-30-img",
+      "med-rep-30-vid"
+    ]
+  },
+  {
+    "id": "rep-31",
+    "title": "碧涌芦笙",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "danceTypeId": "d-33",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把芷江碧涌芦笙舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-31-img",
+      "med-rep-31-vid"
+    ]
+  },
+  {
+    "id": "rep-32",
+    "title": "凉伞多耶",
+    "sample": true,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "danceTypeId": "d-35",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把新晃凉伞多耶压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-32-img",
+      "med-rep-32-vid"
+    ]
+  },
+  {
+    "id": "rep-33",
+    "title": "宝镜长鼓",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "danceTypeId": "d-40",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把江华宝镜盘王舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-33-img",
+      "med-rep-33-vid"
+    ]
+  },
+  {
+    "id": "rep-34",
+    "title": "勾蓝长鼓",
+    "sample": true,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "danceTypeId": "d-42",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把江永勾蓝瑶族长鼓舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-34-img",
+      "med-rep-34-vid"
+    ]
+  },
+  {
+    "id": "rep-35",
+    "title": "仗鼓三人舞",
+    "sample": true,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "danceTypeId": "d-47",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把桑植白族仗鼓舞压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-35-img",
+      "med-rep-35-vid"
+    ]
+  },
+  {
+    "id": "rep-36",
+    "title": "香火龙·舞台版",
+    "sample": true,
+    "ethnicGroupId": "han",
+    "countyId": "rucheng",
+    "danceTypeId": "d-53",
+    "form": "舞台或课堂改编（示例）",
+    "summary": "示例。把汝城香火龙压缩成可在剧场或教室演的短章，动作动机仍来自该舞种。",
+    "mediaIds": [
+      "med-rep-36-img",
+      "med-rep-36-vid"
+    ]
+  }
+]

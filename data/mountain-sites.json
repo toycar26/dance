@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mountain-01",
+    "title": "十八洞小学教学点",
+    "sample": true,
+    "place": "花垣县十八洞小学（示例）",
+    "story": "示例。三日课：第一天听鼓，第二天站位，第三天只做学生自己愿意展示的八拍。不拍摄未同意的儿童正脸。",
+    "mediaIds": [
+      "med-mountain-01-img",
+      "med-mountain-01-vid"
+    ]
+  },
+  {
+    "id": "mountain-02",
+    "title": "里耶镇教学点",
+    "sample": true,
+    "place": "龙山县里耶镇教学点（示例）",
+    "story": "示例。摆手舞只教小摆手的基本步，毛古斯涉及仪式，课堂上不模仿祭祀段。",
+    "mediaIds": [
+      "med-mountain-02-img",
+      "med-mountain-02-vid"
+    ]
+  },
+  {
+    "id": "mountain-03",
+    "title": "坪坦乡教学点",
+    "sample": true,
+    "place": "通道县坪坦乡教学点（示例）",
+    "story": "示例。多耶放在课间操的位置试验，芦笙由当地老师吹，志愿者不代替。",
+    "mediaIds": [
+      "med-mountain-03-img",
+      "med-mountain-03-vid"
+    ]
+  },
+  {
+    "id": "mountain-04",
+    "title": "水口镇教学点",
+    "sample": true,
+    "place": "江华县水口镇教学点（示例）",
+    "story": "示例。长鼓较重，小学段只用纸筒替代教握法和方向，真鼓留给高年级兴趣组。",
+    "mediaIds": [
+      "med-mountain-04-img",
+      "med-mountain-04-vid"
+    ]
+  },
+  {
+    "id": "mountain-05",
+    "title": "南山教学点",
+    "sample": true,
+    "place": "城步县南山教学点（示例）",
+    "story": "示例。吊龙需要人数和场地，短课只拆步伐和鼓点，不扎龙。天气不好就改室内鼓圈。",
+    "mediaIds": [
+      "med-mountain-05-img",
+      "med-mountain-05-vid"
+    ]
+  },
+  {
+    "id": "mountain-06",
+    "title": "洪家关教学点",
+    "sample": true,
+    "place": "桑植县洪家关教学点（示例）",
+    "story": "示例。仗鼓、九子鞭分两天。课程结束把鼓留下，并约下次回访，不办告别汇演。",
+    "mediaIds": [
+      "med-mountain-06-img",
+      "med-mountain-06-vid"
+    ]
+  }
+]

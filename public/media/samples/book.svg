@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="教材">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12324d"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="470" cy="168" r="92" fill="none" stroke="#e6c27a" stroke-width="2" opacity="0.8"/>
+  <circle cx="470" cy="168" r="36" fill="#e6c27a" opacity="0.9"/>
+  <path d="M70 292c70-90 150-90 230 0" fill="none" stroke="#e6c27a" stroke-width="3"/>
+  <path d="M40 40h24v24H40z" fill="none" stroke="#e6c27a" stroke-width="2"/>
+  <text x="48" y="92" fill="#e6c27a" font-size="22" font-family="WenQuanYi Micro Hei, Microsoft YaHei, sans-serif">教材</text>
+  <text x="48" y="250" fill="#e7f2fb" font-size="34" font-family="WenQuanYi Micro Hei, Microsoft YaHei, sans-serif">读本</text>
+  <text x="48" y="348" fill="#8eabc0" font-size="16" font-family="WenQuanYi Micro Hei, Microsoft YaHei, sans-serif">示例示意图 · 非正式田野照片</text>
+</svg>

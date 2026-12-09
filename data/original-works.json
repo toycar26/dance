@@ -1,0 +1,416 @@
+[
+  {
+    "id": "work-01",
+    "title": "鼓从苗山来",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "countyIds": [
+      "huayuan"
+    ],
+    "danceTypeIds": [
+      "d-01"
+    ],
+    "durationMin": 16,
+    "synopsis": "示例原创。以花垣苗族猴儿鼓舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-01-img",
+      "med-work-01-vid"
+    ]
+  },
+  {
+    "id": "work-02",
+    "title": "边城一鼓",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "countyIds": [
+      "fenghuang"
+    ],
+    "danceTypeIds": [
+      "d-03"
+    ],
+    "durationMin": 14,
+    "synopsis": "示例原创。以凤凰苗族鼓舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-02-img",
+      "med-work-02-vid"
+    ]
+  },
+  {
+    "id": "work-03",
+    "title": "德夯星夜",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "miao"
+    ],
+    "countyIds": [
+      "jishou"
+    ],
+    "danceTypeIds": [
+      "d-06"
+    ],
+    "durationMin": 12,
+    "synopsis": "示例原创。以吉首德夯苗鼓的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-03-img",
+      "med-work-03-vid"
+    ]
+  },
+  {
+    "id": "work-04",
+    "title": "摆手司城",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "tujia"
+    ],
+    "countyIds": [
+      "yongshun"
+    ],
+    "danceTypeIds": [
+      "d-17"
+    ],
+    "durationMin": 18,
+    "synopsis": "示例原创。以永顺双凤摆手舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-04-img",
+      "med-work-04-vid"
+    ]
+  },
+  {
+    "id": "work-05",
+    "title": "毛古斯·捞车",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "tujia"
+    ],
+    "countyIds": [
+      "longshan"
+    ],
+    "danceTypeIds": [
+      "d-20"
+    ],
+    "durationMin": 15,
+    "synopsis": "示例原创。以龙山捞车毛古斯的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-05-img",
+      "med-work-05-vid"
+    ]
+  },
+  {
+    "id": "work-06",
+    "title": "铜铃八宝",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "tujia"
+    ],
+    "countyIds": [
+      "baojing"
+    ],
+    "danceTypeIds": [
+      "d-25"
+    ],
+    "durationMin": 11,
+    "synopsis": "示例原创。以保靖碗米坡八宝铜铃的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-06-img",
+      "med-work-06-vid"
+    ]
+  },
+  {
+    "id": "work-07",
+    "title": "芦笙夜话",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "countyIds": [
+      "tongdao"
+    ],
+    "danceTypeIds": [
+      "d-29"
+    ],
+    "durationMin": 13,
+    "synopsis": "示例原创。以通道皇都芦笙舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-07-img",
+      "med-work-07-vid"
+    ]
+  },
+  {
+    "id": "work-08",
+    "title": "多耶坪坦",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "countyIds": [
+      "tongdao"
+    ],
+    "danceTypeIds": [
+      "d-30"
+    ],
+    "durationMin": 10,
+    "synopsis": "示例原创。以通道坪坦多耶的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-08-img",
+      "med-work-08-vid"
+    ]
+  },
+  {
+    "id": "work-09",
+    "title": "高椅哆耶",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "dong"
+    ],
+    "countyIds": [
+      "huitong"
+    ],
+    "danceTypeIds": [
+      "d-31"
+    ],
+    "durationMin": 12,
+    "synopsis": "示例原创。以会同高椅哆耶的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-09-img",
+      "med-work-09-vid"
+    ]
+  },
+  {
+    "id": "work-10",
+    "title": "长鼓盘王",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "countyIds": [
+      "jianghua"
+    ],
+    "danceTypeIds": [
+      "d-39"
+    ],
+    "durationMin": 17,
+    "synopsis": "示例原创。以江华瑶族长鼓舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-10-img",
+      "med-work-10-vid"
+    ]
+  },
+  {
+    "id": "work-11",
+    "title": "勾蓝瑶色",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "countyIds": [
+      "jiangyong"
+    ],
+    "danceTypeIds": [
+      "d-42"
+    ],
+    "durationMin": 12,
+    "synopsis": "示例原创。以江永勾蓝瑶族长鼓舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-11-img",
+      "med-work-11-vid"
+    ]
+  },
+  {
+    "id": "work-12",
+    "title": "呜哇花瑶",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "countyIds": [
+      "longhui"
+    ],
+    "danceTypeIds": [
+      "d-44"
+    ],
+    "durationMin": 14,
+    "synopsis": "示例原创。以隆回花瑶呜哇歌舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-12-img",
+      "med-work-12-vid"
+    ]
+  },
+  {
+    "id": "work-13",
+    "title": "仗鼓少年",
+    "sample": true,
+    "year": 2024,
+    "ethnicGroupIds": [
+      "bai"
+    ],
+    "countyIds": [
+      "sangzhi"
+    ],
+    "danceTypeIds": [
+      "d-47"
+    ],
+    "durationMin": 11,
+    "synopsis": "示例原创。以桑植白族仗鼓舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-13-img",
+      "med-work-13-vid"
+    ]
+  },
+  {
+    "id": "work-14",
+    "title": "九子鞭",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "bai"
+    ],
+    "countyIds": [
+      "sangzhi"
+    ],
+    "danceTypeIds": [
+      "d-48"
+    ],
+    "durationMin": 9,
+    "synopsis": "示例原创。以桑植九子鞭的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-14-img",
+      "med-work-14-vid"
+    ]
+  },
+  {
+    "id": "work-15",
+    "title": "梅山火",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "han"
+    ],
+    "countyIds": [
+      "anhua"
+    ],
+    "danceTypeIds": [
+      "d-51"
+    ],
+    "durationMin": 13,
+    "synopsis": "示例原创。以安化梅山傩舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-15-img",
+      "med-work-15-vid"
+    ]
+  },
+  {
+    "id": "work-16",
+    "title": "香火龙",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "han"
+    ],
+    "countyIds": [
+      "rucheng"
+    ],
+    "danceTypeIds": [
+      "d-53"
+    ],
+    "durationMin": 12,
+    "synopsis": "示例原创。以汝城香火龙的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-16-img",
+      "med-work-16-vid"
+    ]
+  },
+  {
+    "id": "work-17",
+    "title": "山那边的课",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "miao",
+      "tujia",
+      "dong",
+      "yao"
+    ],
+    "countyIds": [
+      "huayuan",
+      "tongdao",
+      "jianghua"
+    ],
+    "danceTypeIds": [
+      "d-01",
+      "d-29",
+      "d-39"
+    ],
+    "durationMin": 20,
+    "synopsis": "示例原创。以花垣苗族猴儿鼓舞、通道皇都芦笙舞、江华瑶族长鼓舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-17-img",
+      "med-work-17-vid"
+    ]
+  },
+  {
+    "id": "work-18",
+    "title": "两创赋美",
+    "sample": true,
+    "year": 2025,
+    "ethnicGroupIds": [
+      "miao",
+      "tujia",
+      "dong",
+      "yao",
+      "bai",
+      "han"
+    ],
+    "countyIds": [
+      "jishou",
+      "yongshun",
+      "tongdao"
+    ],
+    "danceTypeIds": [
+      "d-06",
+      "d-17",
+      "d-29"
+    ],
+    "durationMin": 22,
+    "synopsis": "示例原创。以吉首德夯苗鼓、永顺双凤摆手舞、通道皇都芦笙舞的动作为动机，在舞台上重排队列与节奏，不把村寨仪式的顺序打散。演职员、舞美和成片都还是空位。",
+    "mediaIds": [
+      "med-work-18-img",
+      "med-work-18-vid"
+    ]
+  },
+  {
+    "id": "work-19",
+    "title": "过山谣",
+    "sample": false,
+    "year": 2026,
+    "ethnicGroupIds": [
+      "yao"
+    ],
+    "countyIds": [
+      "jianghua"
+    ],
+    "danceTypeIds": [
+      "d-39"
+    ],
+    "durationMin": 7,
+    "synopsis": "瑶族原创，这一条是乙组成片。过山瑶世代翻山迁徙，把路程、盘王和长鼓留在歌谣里。作品以此为题，收成一章可以完整观看的舞台舞蹈。片长 6 分 50 秒，源文件标注 10 月 26 日。台账暂挂江华瑶族长鼓舞；演职员、舞美和更细的段落说明还可以补。",
+    "mediaIds": [
+      "med-work-19-vid"
+    ]
+  }
+]

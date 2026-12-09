@@ -1,0 +1,4091 @@
+[
+  {
+    "id": "v-fenghuang-01",
+    "name": "老家寨",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.51128,
+    "lat": 28.0061,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。老家寨在腊尔山台地上。年节和接龙时，鼓手站在场坝中央，妇女以步点应鼓。本条只留下结构，鼓点谱和受访人名待补。",
+    "fieldwork": {
+      "visitedAt": "2023-03-11",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。老家寨在腊尔山台地上。年节和接龙时，鼓手站在场坝中央，妇女以步点应鼓。本条只留下结构，鼓点谱和受访人名待补。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-fenghuang-1"
+      ],
+      "danceTypeIds": [
+        "d-03",
+        "d-04"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-01-img-1",
+        "med-v-fenghuang-01-img-2",
+        "med-v-fenghuang-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-02",
+    "name": "勾良苗寨",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.34616,
+    "lat": 27.81991,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰苗族接龙舞、凤凰腊尔山跳香。",
+    "fieldwork": {
+      "visitedAt": "2023-03-16",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择勾良苗寨，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰苗族接龙舞、凤凰腊尔山跳香。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-fenghuang-2"
+      ],
+      "danceTypeIds": [
+        "d-04",
+        "d-05"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-02-img-1",
+        "med-v-fenghuang-02-img-2",
+        "med-v-fenghuang-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-03",
+    "name": "老洞苗寨",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.42452,
+    "lat": 27.957,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰腊尔山跳香、凤凰苗族鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-03-21",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择老洞苗寨，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰腊尔山跳香、凤凰苗族鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-05",
+        "d-03"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-03-img-1",
+        "med-v-fenghuang-03-img-2",
+        "med-v-fenghuang-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-04",
+    "name": "黄毛坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.49889,
+    "lat": 28.05441,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰苗族鼓舞、凤凰苗族接龙舞。",
+    "fieldwork": {
+      "visitedAt": "2023-03-26",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择黄毛坪村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰苗族鼓舞、凤凰苗族接龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-03",
+        "d-04"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-04-img-1",
+        "med-v-fenghuang-04-img-2",
+        "med-v-fenghuang-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-05",
+    "name": "米良村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.39612,
+    "lat": 28.11208,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰苗族接龙舞、凤凰腊尔山跳香。",
+    "fieldwork": {
+      "visitedAt": "2023-03-31",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择米良村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰苗族接龙舞、凤凰腊尔山跳香。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-04",
+        "d-05"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-05-img-1",
+        "med-v-fenghuang-05-img-2",
+        "med-v-fenghuang-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-06",
+    "name": "麻冲村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.59908,
+    "lat": 27.86728,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰腊尔山跳香、凤凰苗族鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-04-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择麻冲村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰腊尔山跳香、凤凰苗族鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-05",
+        "d-03"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-06-img-1",
+        "med-v-fenghuang-06-img-2",
+        "med-v-fenghuang-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-07",
+    "name": "舒家塘村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.63496,
+    "lat": 28.20296,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰苗族鼓舞、凤凰苗族接龙舞。",
+    "fieldwork": {
+      "visitedAt": "2023-04-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择舒家塘村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰苗族鼓舞、凤凰苗族接龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-03",
+        "d-04"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-07-img-1",
+        "med-v-fenghuang-07-img-2",
+        "med-v-fenghuang-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-08",
+    "name": "拉毫村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.44511,
+    "lat": 28.02764,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰苗族接龙舞、凤凰腊尔山跳香。",
+    "fieldwork": {
+      "visitedAt": "2023-04-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择拉毫村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰苗族接龙舞、凤凰腊尔山跳香。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-04",
+        "d-05"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-08-img-1",
+        "med-v-fenghuang-08-img-2",
+        "med-v-fenghuang-08-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-09",
+    "name": "早岗村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.51476,
+    "lat": 27.8673,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰腊尔山跳香、凤凰苗族鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-04-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择早岗村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰腊尔山跳香、凤凰苗族鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-05",
+        "d-03"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-09-img-1",
+        "med-v-fenghuang-09-img-2",
+        "med-v-fenghuang-09-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-fenghuang-10",
+    "name": "板畔村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "fenghuang",
+    "lng": 109.70347,
+    "lat": 27.99561,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凤凰县的苗族村落，关联凤凰苗族鼓舞、凤凰苗族接龙舞。",
+    "fieldwork": {
+      "visitedAt": "2023-04-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择板畔村，是因为它落在凤凰县的苗族舞蹈分布里，舞种暂记为凤凰苗族鼓舞、凤凰苗族接龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-03",
+        "d-04"
+      ],
+      "mediaIds": [
+        "med-v-fenghuang-10-img-1",
+        "med-v-fenghuang-10-img-2",
+        "med-v-fenghuang-10-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-01",
+    "name": "十八洞村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.43194,
+    "lat": 28.426,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。十八洞是花垣被外面叫得最多的苗寨。猴儿鼓、四面鼓先挂在舞种表上，击鼓身段和传授关系等正式访谈再写。",
+    "fieldwork": {
+      "visitedAt": "2023-04-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。十八洞是花垣被外面叫得最多的苗寨。猴儿鼓、四面鼓先挂在舞种表上，击鼓身段和传授关系等正式访谈再写。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-huayuan-1"
+      ],
+      "danceTypeIds": [
+        "d-01",
+        "d-02"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-01-img-1",
+        "med-v-huayuan-01-img-2",
+        "med-v-huayuan-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-02",
+    "name": "板栗村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.41569,
+    "lat": 28.33162,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族四面鼓、花垣苗族猴儿鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-05-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择板栗村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族四面鼓、花垣苗族猴儿鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-huayuan-2"
+      ],
+      "danceTypeIds": [
+        "d-02",
+        "d-01"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-02-img-1",
+        "med-v-huayuan-02-img-2",
+        "med-v-huayuan-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-03",
+    "name": "金龙村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.58103,
+    "lat": 28.38981,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族猴儿鼓舞、花垣苗族四面鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-05-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择金龙村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族猴儿鼓舞、花垣苗族四面鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-01",
+        "d-02"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-03-img-1",
+        "med-v-huayuan-03-img-2",
+        "med-v-huayuan-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-04",
+    "name": "张刀村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.36051,
+    "lat": 28.32249,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族四面鼓、花垣苗族猴儿鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-05-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择张刀村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族四面鼓、花垣苗族猴儿鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-02",
+        "d-01"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-04-img-1",
+        "med-v-huayuan-04-img-2",
+        "med-v-huayuan-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-05",
+    "name": "猫儿村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.51572,
+    "lat": 28.59646,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族猴儿鼓舞、花垣苗族四面鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-05-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择猫儿村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族猴儿鼓舞、花垣苗族四面鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-01",
+        "d-02"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-05-img-1",
+        "med-v-huayuan-05-img-2",
+        "med-v-huayuan-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-06",
+    "name": "排碧村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.44213,
+    "lat": 28.59216,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族四面鼓、花垣苗族猴儿鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-05-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择排碧村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族四面鼓、花垣苗族猴儿鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-02",
+        "d-01"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-06-img-1",
+        "med-v-huayuan-06-img-2",
+        "med-v-huayuan-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-07",
+    "name": "董马库村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.40288,
+    "lat": 28.472,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族猴儿鼓舞、花垣苗族四面鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-05-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择董马库村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族猴儿鼓舞、花垣苗族四面鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-01",
+        "d-02"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-07-img-1",
+        "med-v-huayuan-07-img-2",
+        "med-v-huayuan-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huayuan-08",
+    "name": "狮子桥村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "huayuan",
+    "lng": 109.29591,
+    "lat": 28.40139,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花垣县的苗族村落，关联花垣苗族四面鼓、花垣苗族猴儿鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-04",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择狮子桥村，是因为它落在花垣县的苗族舞蹈分布里，舞种暂记为花垣苗族四面鼓、花垣苗族猴儿鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-02",
+        "d-01"
+      ],
+      "mediaIds": [
+        "med-v-huayuan-08-img-1",
+        "med-v-huayuan-08-img-2",
+        "med-v-huayuan-08-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jishou-01",
+    "name": "德夯村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "jishou",
+    "lng": 109.76251,
+    "lat": 28.31,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。德夯的苗鼓既在迎宾的场上，也在村民自己的排练里。示例记录不把旅游展演当成全部。",
+    "fieldwork": {
+      "visitedAt": "2023-06-09",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。德夯的苗鼓既在迎宾的场上，也在村民自己的排练里。示例记录不把旅游展演当成全部。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-jishou-1"
+      ],
+      "danceTypeIds": [
+        "d-06",
+        "d-07"
+      ],
+      "mediaIds": [
+        "med-v-jishou-01-img-1",
+        "med-v-jishou-01-img-2",
+        "med-v-jishou-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jishou-02",
+    "name": "矮寨村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "jishou",
+    "lng": 109.55341,
+    "lat": 28.19278,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。吉首市的苗族村落，关联吉首矮寨团圆鼓舞、吉首德夯苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-06-14",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择矮寨村，是因为它落在吉首市的苗族舞蹈分布里，舞种暂记为吉首矮寨团圆鼓舞、吉首德夯苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-jishou-2"
+      ],
+      "danceTypeIds": [
+        "d-07",
+        "d-06"
+      ],
+      "mediaIds": [
+        "med-v-jishou-02-img-1",
+        "med-v-jishou-02-img-2",
+        "med-v-jishou-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jishou-03",
+    "name": "寨阳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "jishou",
+    "lng": 109.8687,
+    "lat": 28.30182,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。吉首市的苗族村落，关联吉首德夯苗鼓、吉首矮寨团圆鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-19",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择寨阳村，是因为它落在吉首市的苗族舞蹈分布里，舞种暂记为吉首德夯苗鼓、吉首矮寨团圆鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-06",
+        "d-07"
+      ],
+      "mediaIds": [
+        "med-v-jishou-03-img-1",
+        "med-v-jishou-03-img-2",
+        "med-v-jishou-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jishou-04",
+    "name": "小溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "jishou",
+    "lng": 109.82997,
+    "lat": 28.45479,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。吉首市的苗族村落，关联吉首矮寨团圆鼓舞、吉首德夯苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-06-24",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择小溪村，是因为它落在吉首市的苗族舞蹈分布里，舞种暂记为吉首矮寨团圆鼓舞、吉首德夯苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-07",
+        "d-06"
+      ],
+      "mediaIds": [
+        "med-v-jishou-04-img-1",
+        "med-v-jishou-04-img-2",
+        "med-v-jishou-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jishou-05",
+    "name": "坪朗村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "jishou",
+    "lng": 109.80459,
+    "lat": 28.33182,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。吉首市的土家族村落，关联吉首丹青舍巴舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-29",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择坪朗村，是因为它落在吉首市的土家族舞蹈分布里，舞种暂记为吉首丹青舍巴舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-26"
+      ],
+      "mediaIds": [
+        "med-v-jishou-05-img-1",
+        "med-v-jishou-05-img-2",
+        "med-v-jishou-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jishou-06",
+    "name": "丹青村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "jishou",
+    "lng": 109.96344,
+    "lat": 28.32888,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。吉首市的土家族村落，关联吉首丹青舍巴舞。",
+    "fieldwork": {
+      "visitedAt": "2023-07-04",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择丹青村，是因为它落在吉首市的土家族舞蹈分布里，舞种暂记为吉首丹青舍巴舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-26"
+      ],
+      "mediaIds": [
+        "med-v-jishou-06-img-1",
+        "med-v-jishou-06-img-2",
+        "med-v-jishou-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-luxi-01",
+    "name": "浦市镇",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "lng": 109.99613,
+    "lat": 28.1585,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。浦市是沅水边的老街，周边苗寨仍把鼓点用在节庆里。踏虎、浦市两条路径都先归到县里，等分村补记。",
+    "fieldwork": {
+      "visitedAt": "2023-07-09",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。浦市是沅水边的老街，周边苗寨仍把鼓点用在节庆里。踏虎、浦市两条路径都先归到县里，等分村补记。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-luxi-1"
+      ],
+      "danceTypeIds": [
+        "d-08",
+        "d-16"
+      ],
+      "mediaIds": [
+        "med-v-luxi-01-img-1",
+        "med-v-luxi-01-img-2",
+        "med-v-luxi-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-luxi-02",
+    "name": "洗溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "lng": 109.99981,
+    "lat": 28.26007,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。泸溪县的苗族村落，关联泸溪浦市苗鼓、泸溪踏虎苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-07-14",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择洗溪村，是因为它落在泸溪县的苗族舞蹈分布里，舞种暂记为泸溪浦市苗鼓、泸溪踏虎苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-luxi-2"
+      ],
+      "danceTypeIds": [
+        "d-16",
+        "d-08"
+      ],
+      "mediaIds": [
+        "med-v-luxi-02-img-1",
+        "med-v-luxi-02-img-2",
+        "med-v-luxi-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-luxi-03",
+    "name": "踏虎村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "lng": 110.11216,
+    "lat": 28.38976,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。泸溪县的苗族村落，关联泸溪踏虎苗鼓、泸溪浦市苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-07-19",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择踏虎村，是因为它落在泸溪县的苗族舞蹈分布里，舞种暂记为泸溪踏虎苗鼓、泸溪浦市苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-08",
+        "d-16"
+      ],
+      "mediaIds": [
+        "med-v-luxi-03-img-1",
+        "med-v-luxi-03-img-2",
+        "med-v-luxi-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-luxi-04",
+    "name": "合水村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "lng": 109.95272,
+    "lat": 27.95922,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。泸溪县的苗族村落，关联泸溪浦市苗鼓、泸溪踏虎苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-07-24",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择合水村，是因为它落在泸溪县的苗族舞蹈分布里，舞种暂记为泸溪浦市苗鼓、泸溪踏虎苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-16",
+        "d-08"
+      ],
+      "mediaIds": [
+        "med-v-luxi-04-img-1",
+        "med-v-luxi-04-img-2",
+        "med-v-luxi-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-luxi-05",
+    "name": "潭溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "lng": 109.97978,
+    "lat": 28.10766,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。泸溪县的苗族村落，关联泸溪踏虎苗鼓、泸溪浦市苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-07-29",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择潭溪村，是因为它落在泸溪县的苗族舞蹈分布里，舞种暂记为泸溪踏虎苗鼓、泸溪浦市苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-08",
+        "d-16"
+      ],
+      "mediaIds": [
+        "med-v-luxi-05-img-1",
+        "med-v-luxi-05-img-2",
+        "med-v-luxi-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-luxi-06",
+    "name": "八什坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "luxi",
+    "lng": 110.06267,
+    "lat": 28.31392,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。泸溪县的苗族村落，关联泸溪浦市苗鼓、泸溪踏虎苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-08-03",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择八什坪村，是因为它落在泸溪县的苗族舞蹈分布里，舞种暂记为泸溪浦市苗鼓、泸溪踏虎苗鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-16",
+        "d-08"
+      ],
+      "mediaIds": [
+        "med-v-luxi-06-img-1",
+        "med-v-luxi-06-img-2",
+        "med-v-luxi-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-01",
+    "name": "吕洞村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "lng": 109.56387,
+    "lat": 28.66643,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。吕洞山的苗鼓和碗米坡的土家铜铃不在同一个村子。此条只记吕洞的苗鼓。",
+    "fieldwork": {
+      "visitedAt": "2023-08-08",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。吕洞山的苗鼓和碗米坡的土家铜铃不在同一个村子。此条只记吕洞的苗鼓。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-baojing-1"
+      ],
+      "danceTypeIds": [
+        "d-09"
+      ],
+      "mediaIds": [
+        "med-v-baojing-01-img-1",
+        "med-v-baojing-01-img-2",
+        "med-v-baojing-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-02",
+    "name": "水田村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "lng": 109.56178,
+    "lat": 28.85643,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。保靖县的苗族村落，关联保靖吕洞鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-08-13",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择水田村，是因为它落在保靖县的苗族舞蹈分布里，舞种暂记为保靖吕洞鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-baojing-2"
+      ],
+      "danceTypeIds": [
+        "d-09"
+      ],
+      "mediaIds": [
+        "med-v-baojing-02-img-1",
+        "med-v-baojing-02-img-2",
+        "med-v-baojing-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-03",
+    "name": "葫芦村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "lng": 109.35025,
+    "lat": 28.60103,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。保靖县的苗族村落，关联保靖吕洞鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-08-18",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择葫芦村，是因为它落在保靖县的苗族舞蹈分布里，舞种暂记为保靖吕洞鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-09"
+      ],
+      "mediaIds": [
+        "med-v-baojing-03-img-1",
+        "med-v-baojing-03-img-2",
+        "med-v-baojing-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-04",
+    "name": "普戎村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "lng": 109.65079,
+    "lat": 28.40519,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。保靖县的苗族村落，关联保靖吕洞鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-08-23",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择普戎村，是因为它落在保靖县的苗族舞蹈分布里，舞种暂记为保靖吕洞鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-09"
+      ],
+      "mediaIds": [
+        "med-v-baojing-04-img-1",
+        "med-v-baojing-04-img-2",
+        "med-v-baojing-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-05",
+    "name": "比耳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "lng": 109.62008,
+    "lat": 28.68071,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。保靖县的苗族村落，关联保靖吕洞鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-08-28",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择比耳村，是因为它落在保靖县的苗族舞蹈分布里，舞种暂记为保靖吕洞鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-09"
+      ],
+      "mediaIds": [
+        "med-v-baojing-05-img-1",
+        "med-v-baojing-05-img-2",
+        "med-v-baojing-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-06",
+    "name": "夯沙村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "baojing",
+    "lng": 109.55722,
+    "lat": 28.80054,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。保靖县的苗族村落，关联保靖吕洞鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-09-02",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择夯沙村，是因为它落在保靖县的苗族舞蹈分布里，舞种暂记为保靖吕洞鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-09"
+      ],
+      "mediaIds": [
+        "med-v-baojing-06-img-1",
+        "med-v-baojing-06-img-2",
+        "med-v-baojing-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-baojing-07",
+    "name": "碗米坡村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "baojing",
+    "lng": 109.79255,
+    "lat": 28.5994,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。保靖县的土家族村落，关联保靖碗米坡八宝铜铃。",
+    "fieldwork": {
+      "visitedAt": "2023-09-07",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择碗米坡村，是因为它落在保靖县的土家族舞蹈分布里，舞种暂记为保靖碗米坡八宝铜铃。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-25"
+      ],
+      "mediaIds": [
+        "med-v-baojing-07-img-1",
+        "med-v-baojing-07-img-2",
+        "med-v-baojing-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-guzhang-01",
+    "name": "默戎村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "lng": 109.99829,
+    "lat": 28.59819,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。默戎的摆手堂是土家族舞蹈还在发生的地方。小摆手的步伐和锣鼓点子留待测记。",
+    "fieldwork": {
+      "visitedAt": "2023-09-12",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。默戎的摆手堂是土家族舞蹈还在发生的地方。小摆手的步伐和锣鼓点子留待测记。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-guzhang-1"
+      ],
+      "danceTypeIds": [
+        "d-23",
+        "d-24"
+      ],
+      "mediaIds": [
+        "med-v-guzhang-01-img-1",
+        "med-v-guzhang-01-img-2",
+        "med-v-guzhang-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-guzhang-02",
+    "name": "高峰村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "lng": 110.15773,
+    "lat": 28.54807,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。古丈县的土家族村落，关联古丈高峰铜铃舞、古丈默戎摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-09-17",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择高峰村，是因为它落在古丈县的土家族舞蹈分布里，舞种暂记为古丈高峰铜铃舞、古丈默戎摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-guzhang-2"
+      ],
+      "danceTypeIds": [
+        "d-24",
+        "d-23"
+      ],
+      "mediaIds": [
+        "med-v-guzhang-02-img-1",
+        "med-v-guzhang-02-img-2",
+        "med-v-guzhang-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-guzhang-03",
+    "name": "坪坝村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "lng": 109.88497,
+    "lat": 28.62904,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。古丈县的土家族村落，关联古丈默戎摆手舞、古丈高峰铜铃舞。",
+    "fieldwork": {
+      "visitedAt": "2023-09-22",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择坪坝村，是因为它落在古丈县的土家族舞蹈分布里，舞种暂记为古丈默戎摆手舞、古丈高峰铜铃舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-23",
+        "d-24"
+      ],
+      "mediaIds": [
+        "med-v-guzhang-03-img-1",
+        "med-v-guzhang-03-img-2",
+        "med-v-guzhang-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-guzhang-04",
+    "name": "岩头寨村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "lng": 110.1135,
+    "lat": 28.50744,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。古丈县的土家族村落，关联古丈高峰铜铃舞、古丈默戎摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-09-27",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择岩头寨村，是因为它落在古丈县的土家族舞蹈分布里，舞种暂记为古丈高峰铜铃舞、古丈默戎摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-24",
+        "d-23"
+      ],
+      "mediaIds": [
+        "med-v-guzhang-04-img-1",
+        "med-v-guzhang-04-img-2",
+        "med-v-guzhang-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-guzhang-05",
+    "name": "热溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "lng": 110.07459,
+    "lat": 28.70467,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。古丈县的土家族村落，关联古丈默戎摆手舞、古丈高峰铜铃舞。",
+    "fieldwork": {
+      "visitedAt": "2023-10-02",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择热溪村，是因为它落在古丈县的土家族舞蹈分布里，舞种暂记为古丈默戎摆手舞、古丈高峰铜铃舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-23",
+        "d-24"
+      ],
+      "mediaIds": [
+        "med-v-guzhang-05-img-1",
+        "med-v-guzhang-05-img-2",
+        "med-v-guzhang-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-guzhang-06",
+    "name": "毛坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "guzhang",
+    "lng": 109.87443,
+    "lat": 28.56881,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。古丈县的土家族村落，关联古丈高峰铜铃舞、古丈默戎摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-10-07",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择毛坪村，是因为它落在古丈县的土家族舞蹈分布里，舞种暂记为古丈高峰铜铃舞、古丈默戎摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-24",
+        "d-23"
+      ],
+      "mediaIds": [
+        "med-v-guzhang-06-img-1",
+        "med-v-guzhang-06-img-2",
+        "med-v-guzhang-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-01",
+    "name": "双凤村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 109.97038,
+    "lat": 29.01021,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。双凤与老司城都是摆手舞不能绕开的点。本条以双凤为入口，它和司城舞队的差别还没写完。",
+    "fieldwork": {
+      "visitedAt": "2023-10-12",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。双凤与老司城都是摆手舞不能绕开的点。本条以双凤为入口，它和司城舞队的差别还没写完。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-yongshun-1"
+      ],
+      "danceTypeIds": [
+        "d-17",
+        "d-18"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-01-img-1",
+        "med-v-yongshun-01-img-2",
+        "med-v-yongshun-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-02",
+    "name": "老司城村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 109.66808,
+    "lat": 29.0938,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺老司城摆手舞、永顺颗砂大摆手。",
+    "fieldwork": {
+      "visitedAt": "2023-10-17",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择老司城村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺老司城摆手舞、永顺颗砂大摆手。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-yongshun-2"
+      ],
+      "danceTypeIds": [
+        "d-18",
+        "d-19"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-02-img-1",
+        "med-v-yongshun-02-img-2",
+        "med-v-yongshun-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-03",
+    "name": "司城村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 110.32779,
+    "lat": 28.98925,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺颗砂大摆手、永顺和平小摆手。",
+    "fieldwork": {
+      "visitedAt": "2023-10-22",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择司城村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺颗砂大摆手、永顺和平小摆手。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-19",
+        "d-28"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-03-img-1",
+        "med-v-yongshun-03-img-2",
+        "med-v-yongshun-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-04",
+    "name": "和平村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 109.68814,
+    "lat": 28.86928,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺和平小摆手、永顺双凤摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-10-27",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择和平村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺和平小摆手、永顺双凤摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-28",
+        "d-17"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-04-img-1",
+        "med-v-yongshun-04-img-2",
+        "med-v-yongshun-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-05",
+    "name": "颗砂村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 110.20901,
+    "lat": 28.75977,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺双凤摆手舞、永顺老司城摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-11-01",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择颗砂村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺双凤摆手舞、永顺老司城摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-17",
+        "d-18"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-05-img-1",
+        "med-v-yongshun-05-img-2",
+        "med-v-yongshun-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-06",
+    "name": "大坝村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 110.09488,
+    "lat": 28.98311,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺老司城摆手舞、永顺颗砂大摆手。",
+    "fieldwork": {
+      "visitedAt": "2023-11-06",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择大坝村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺老司城摆手舞、永顺颗砂大摆手。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-18",
+        "d-19"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-06-img-1",
+        "med-v-yongshun-06-img-2",
+        "med-v-yongshun-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-07",
+    "name": "西歧村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 110.06715,
+    "lat": 29.29172,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺颗砂大摆手、永顺和平小摆手。",
+    "fieldwork": {
+      "visitedAt": "2023-11-11",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择西歧村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺颗砂大摆手、永顺和平小摆手。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-19",
+        "d-28"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-07-img-1",
+        "med-v-yongshun-07-img-2",
+        "med-v-yongshun-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-08",
+    "name": "首车村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 109.80725,
+    "lat": 28.94091,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺和平小摆手、永顺双凤摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-11-16",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择首车村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺和平小摆手、永顺双凤摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-28",
+        "d-17"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-08-img-1",
+        "med-v-yongshun-08-img-2",
+        "med-v-yongshun-08-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-09",
+    "name": "对山村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 109.81302,
+    "lat": 29.09644,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺双凤摆手舞、永顺老司城摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-11-21",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择对山村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺双凤摆手舞、永顺老司城摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-17",
+        "d-18"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-09-img-1",
+        "med-v-yongshun-09-img-2",
+        "med-v-yongshun-09-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-yongshun-10",
+    "name": "高坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "yongshun",
+    "lng": 109.70004,
+    "lat": 29.12905,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。永顺县的土家族村落，关联永顺老司城摆手舞、永顺颗砂大摆手。",
+    "fieldwork": {
+      "visitedAt": "2023-11-26",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择高坪村，是因为它落在永顺县的土家族舞蹈分布里，舞种暂记为永顺老司城摆手舞、永顺颗砂大摆手。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-18",
+        "d-19"
+      ],
+      "mediaIds": [
+        "med-v-yongshun-10-img-1",
+        "med-v-yongshun-10-img-2",
+        "med-v-yongshun-10-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-01",
+    "name": "捞车村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.50948,
+    "lat": 29.21941,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。捞车的毛古斯常和舍巴日连在一起。示例笔记只标明狩猎、生产、祭祀三段，分镜以后再补。",
+    "fieldwork": {
+      "visitedAt": "2023-12-01",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。捞车的毛古斯常和舍巴日连在一起。示例笔记只标明狩猎、生产、祭祀三段，分镜以后再补。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-longshan-1"
+      ],
+      "danceTypeIds": [
+        "d-20",
+        "d-21"
+      ],
+      "mediaIds": [
+        "med-v-longshan-01-img-1",
+        "med-v-longshan-01-img-2",
+        "med-v-longshan-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-02",
+    "name": "洗车河村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.53561,
+    "lat": 29.25903,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山农车毛古斯、龙山靛房摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-12-06",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择洗车河村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山农车毛古斯、龙山靛房摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-longshan-2"
+      ],
+      "danceTypeIds": [
+        "d-21",
+        "d-22"
+      ],
+      "mediaIds": [
+        "med-v-longshan-02-img-1",
+        "med-v-longshan-02-img-2",
+        "med-v-longshan-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-03",
+    "name": "里耶村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.77723,
+    "lat": 29.31379,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山靛房摆手舞、龙山洗车河摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-12-11",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择里耶村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山靛房摆手舞、龙山洗车河摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-22",
+        "d-27"
+      ],
+      "mediaIds": [
+        "med-v-longshan-03-img-1",
+        "med-v-longshan-03-img-2",
+        "med-v-longshan-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-04",
+    "name": "苗儿滩村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.40296,
+    "lat": 28.9831,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山洗车河摆手舞、龙山捞车毛古斯。",
+    "fieldwork": {
+      "visitedAt": "2023-12-16",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择苗儿滩村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山洗车河摆手舞、龙山捞车毛古斯。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-27",
+        "d-20"
+      ],
+      "mediaIds": [
+        "med-v-longshan-04-img-1",
+        "med-v-longshan-04-img-2",
+        "med-v-longshan-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-05",
+    "name": "靛房村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.54056,
+    "lat": 29.33314,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山捞车毛古斯、龙山农车毛古斯。",
+    "fieldwork": {
+      "visitedAt": "2023-12-21",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择靛房村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山捞车毛古斯、龙山农车毛古斯。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-20",
+        "d-21"
+      ],
+      "mediaIds": [
+        "med-v-longshan-05-img-1",
+        "med-v-longshan-05-img-2",
+        "med-v-longshan-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-06",
+    "name": "坡脚村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.39856,
+    "lat": 29.41538,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山农车毛古斯、龙山靛房摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-12-26",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择坡脚村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山农车毛古斯、龙山靛房摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-21",
+        "d-22"
+      ],
+      "mediaIds": [
+        "med-v-longshan-06-img-1",
+        "med-v-longshan-06-img-2",
+        "med-v-longshan-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-07",
+    "name": "农车村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.51984,
+    "lat": 29.54918,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山靛房摆手舞、龙山洗车河摆手舞。",
+    "fieldwork": {
+      "visitedAt": "2023-12-31",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择农车村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山靛房摆手舞、龙山洗车河摆手舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-22",
+        "d-27"
+      ],
+      "mediaIds": [
+        "med-v-longshan-07-img-1",
+        "med-v-longshan-07-img-2",
+        "med-v-longshan-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longshan-08",
+    "name": "他砂村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "tujia",
+    "countyId": "longshan",
+    "lng": 109.32328,
+    "lat": 28.89697,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。龙山县的土家族村落，关联龙山洗车河摆手舞、龙山捞车毛古斯。",
+    "fieldwork": {
+      "visitedAt": "2024-01-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择他砂村，是因为它落在龙山县的土家族舞蹈分布里，舞种暂记为龙山洗车河摆手舞、龙山捞车毛古斯。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-27",
+        "d-20"
+      ],
+      "mediaIds": [
+        "med-v-longshan-08-img-1",
+        "med-v-longshan-08-img-2",
+        "med-v-longshan-08-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-01",
+    "name": "皇都侗寨",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.73671,
+    "lat": 26.20864,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。皇都侗寨的鼓楼坪是芦笙踩堂和多耶的场子。夜间场次和日间传授要分开记，现在都还是空位。",
+    "fieldwork": {
+      "visitedAt": "2024-01-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。皇都侗寨的鼓楼坪是芦笙踩堂和多耶的场子。夜间场次和日间传授要分开记，现在都还是空位。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-tongdao-1"
+      ],
+      "danceTypeIds": [
+        "d-29",
+        "d-30"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-01-img-1",
+        "med-v-tongdao-01-img-2",
+        "med-v-tongdao-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-02",
+    "name": "芋头村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.64789,
+    "lat": 26.14851,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道坪坦多耶、通道皇都芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-01-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择芋头村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道坪坦多耶、通道皇都芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-tongdao-2"
+      ],
+      "danceTypeIds": [
+        "d-30",
+        "d-29"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-02-img-1",
+        "med-v-tongdao-02-img-2",
+        "med-v-tongdao-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-03",
+    "name": "坪坦村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.76785,
+    "lat": 26.00948,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道皇都芦笙舞、通道坪坦多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-01-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择坪坦村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道皇都芦笙舞、通道坪坦多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-29",
+        "d-30"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-03-img-1",
+        "med-v-tongdao-03-img-2",
+        "med-v-tongdao-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-04",
+    "name": "阳烂村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.69579,
+    "lat": 26.03779,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道坪坦多耶、通道皇都芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-01-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择阳烂村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道坪坦多耶、通道皇都芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-30",
+        "d-29"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-04-img-1",
+        "med-v-tongdao-04-img-2",
+        "med-v-tongdao-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-05",
+    "name": "黄土村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.62501,
+    "lat": 26.32854,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道皇都芦笙舞、通道坪坦多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-01-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择黄土村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道皇都芦笙舞、通道坪坦多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-29",
+        "d-30"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-05-img-1",
+        "med-v-tongdao-05-img-2",
+        "med-v-tongdao-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-06",
+    "name": "横岭村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.92757,
+    "lat": 26.17039,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道坪坦多耶、通道皇都芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-02-04",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择横岭村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道坪坦多耶、通道皇都芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-30",
+        "d-29"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-06-img-1",
+        "med-v-tongdao-06-img-2",
+        "med-v-tongdao-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-07",
+    "name": "马田村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.88115,
+    "lat": 26.13498,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道皇都芦笙舞、通道坪坦多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-02-09",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择马田村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道皇都芦笙舞、通道坪坦多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-29",
+        "d-30"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-07-img-1",
+        "med-v-tongdao-07-img-2",
+        "med-v-tongdao-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-08",
+    "name": "坪阳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.6569,
+    "lat": 26.27653,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道坪坦多耶、通道皇都芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-02-14",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择坪阳村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道坪坦多耶、通道皇都芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-30",
+        "d-29"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-08-img-1",
+        "med-v-tongdao-08-img-2",
+        "med-v-tongdao-08-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-09",
+    "name": "陇城村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.77043,
+    "lat": 26.2909,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道皇都芦笙舞、通道坪坦多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-02-19",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择陇城村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道皇都芦笙舞、通道坪坦多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-29",
+        "d-30"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-09-img-1",
+        "med-v-tongdao-09-img-2",
+        "med-v-tongdao-09-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-tongdao-10",
+    "name": "播阳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "tongdao",
+    "lng": 109.8449,
+    "lat": 26.35768,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。通道侗族自治县的侗族村落，关联通道坪坦多耶、通道皇都芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-02-24",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择播阳村，是因为它落在通道侗族自治县的侗族舞蹈分布里，舞种暂记为通道坪坦多耶、通道皇都芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-30",
+        "d-29"
+      ],
+      "mediaIds": [
+        "med-v-tongdao-10-img-1",
+        "med-v-tongdao-10-img-2",
+        "med-v-tongdao-10-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-01",
+    "name": "地笋村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "jingzhou",
+    "lng": 109.58459,
+    "lat": 26.54287,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。地笋以苗族歌鼟出名，踏歌是它进入这张舞蹈台账的理由。侗族芦笙在本县的其他村子另记。",
+    "fieldwork": {
+      "visitedAt": "2024-02-29",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。地笋以苗族歌鼟出名，踏歌是它进入这张舞蹈台账的理由。侗族芦笙在本县的其他村子另记。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-jingzhou-1"
+      ],
+      "danceTypeIds": [
+        "d-15"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-01-img-1",
+        "med-v-jingzhou-01-img-2",
+        "med-v-jingzhou-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-02",
+    "name": "岩脚村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "jingzhou",
+    "lng": 109.51491,
+    "lat": 26.45818,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。靖州苗族侗族自治县的侗族村落，关联靖州藕团侗族芦笙。",
+    "fieldwork": {
+      "visitedAt": "2024-03-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择岩脚村，是因为它落在靖州苗族侗族自治县的侗族舞蹈分布里，舞种暂记为靖州藕团侗族芦笙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-jingzhou-2"
+      ],
+      "danceTypeIds": [
+        "d-37"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-02-img-1",
+        "med-v-jingzhou-02-img-2",
+        "med-v-jingzhou-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-03",
+    "name": "新厂村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "jingzhou",
+    "lng": 109.33466,
+    "lat": 26.41634,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。靖州苗族侗族自治县的侗族村落，关联靖州藕团侗族芦笙。",
+    "fieldwork": {
+      "visitedAt": "2024-03-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择新厂村，是因为它落在靖州苗族侗族自治县的侗族舞蹈分布里，舞种暂记为靖州藕团侗族芦笙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-37"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-03-img-1",
+        "med-v-jingzhou-03-img-2",
+        "med-v-jingzhou-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-04",
+    "name": "三锹村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "jingzhou",
+    "lng": 109.43785,
+    "lat": 26.33018,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。靖州苗族侗族自治县的苗族村落，关联靖州地笋歌鼟踏歌。",
+    "fieldwork": {
+      "visitedAt": "2024-03-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择三锹村，是因为它落在靖州苗族侗族自治县的苗族舞蹈分布里，舞种暂记为靖州地笋歌鼟踏歌。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-15"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-04-img-1",
+        "med-v-jingzhou-04-img-2",
+        "med-v-jingzhou-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-05",
+    "name": "藕团村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "jingzhou",
+    "lng": 109.45708,
+    "lat": 26.6071,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。靖州苗族侗族自治县的侗族村落，关联靖州藕团侗族芦笙。",
+    "fieldwork": {
+      "visitedAt": "2024-03-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择藕团村，是因为它落在靖州苗族侗族自治县的侗族舞蹈分布里，舞种暂记为靖州藕团侗族芦笙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-37"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-05-img-1",
+        "med-v-jingzhou-05-img-2",
+        "med-v-jingzhou-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-06",
+    "name": "平茶村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "jingzhou",
+    "lng": 109.38955,
+    "lat": 26.48676,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。靖州苗族侗族自治县的侗族村落，关联靖州藕团侗族芦笙。",
+    "fieldwork": {
+      "visitedAt": "2024-03-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择平茶村，是因为它落在靖州苗族侗族自治县的侗族舞蹈分布里，舞种暂记为靖州藕团侗族芦笙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-37"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-06-img-1",
+        "med-v-jingzhou-06-img-2",
+        "med-v-jingzhou-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jingzhou-07",
+    "name": "寨牙村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "jingzhou",
+    "lng": 109.48419,
+    "lat": 26.27379,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。靖州苗族侗族自治县的侗族村落，关联靖州藕团侗族芦笙。",
+    "fieldwork": {
+      "visitedAt": "2024-03-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择寨牙村，是因为它落在靖州苗族侗族自治县的侗族舞蹈分布里，舞种暂记为靖州藕团侗族芦笙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-37"
+      ],
+      "mediaIds": [
+        "med-v-jingzhou-07-img-1",
+        "med-v-jingzhou-07-img-2",
+        "med-v-jingzhou-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-zhijiang-01",
+    "name": "碧涌村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "lng": 109.60329,
+    "lat": 27.39517,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芷江侗乡的芦笙舞队仍随节庆出门。碧涌这一条用来占住县域入口，曲目单尚未核对。",
+    "fieldwork": {
+      "visitedAt": "2024-04-04",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。芷江侗乡的芦笙舞队仍随节庆出门。碧涌这一条用来占住县域入口，曲目单尚未核对。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-zhijiang-1"
+      ],
+      "danceTypeIds": [
+        "d-33",
+        "d-34"
+      ],
+      "mediaIds": [
+        "med-v-zhijiang-01-img-1",
+        "med-v-zhijiang-01-img-2",
+        "med-v-zhijiang-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-zhijiang-02",
+    "name": "罗卜田村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "lng": 109.51682,
+    "lat": 27.22888,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芷江侗族自治县的侗族村落，关联芷江罗卜田多耶、芷江碧涌芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-04-09",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择罗卜田村，是因为它落在芷江侗族自治县的侗族舞蹈分布里，舞种暂记为芷江罗卜田多耶、芷江碧涌芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-zhijiang-2"
+      ],
+      "danceTypeIds": [
+        "d-34",
+        "d-33"
+      ],
+      "mediaIds": [
+        "med-v-zhijiang-02-img-1",
+        "med-v-zhijiang-02-img-2",
+        "med-v-zhijiang-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-zhijiang-03",
+    "name": "大树坳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "lng": 109.41705,
+    "lat": 27.16068,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芷江侗族自治县的侗族村落，关联芷江碧涌芦笙舞、芷江罗卜田多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-04-14",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择大树坳村，是因为它落在芷江侗族自治县的侗族舞蹈分布里，舞种暂记为芷江碧涌芦笙舞、芷江罗卜田多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-33",
+        "d-34"
+      ],
+      "mediaIds": [
+        "med-v-zhijiang-03-img-1",
+        "med-v-zhijiang-03-img-2",
+        "med-v-zhijiang-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-zhijiang-04",
+    "name": "梨溪口村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "lng": 109.47716,
+    "lat": 27.34307,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芷江侗族自治县的侗族村落，关联芷江罗卜田多耶、芷江碧涌芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-04-19",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择梨溪口村，是因为它落在芷江侗族自治县的侗族舞蹈分布里，舞种暂记为芷江罗卜田多耶、芷江碧涌芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-34",
+        "d-33"
+      ],
+      "mediaIds": [
+        "med-v-zhijiang-04-img-1",
+        "med-v-zhijiang-04-img-2",
+        "med-v-zhijiang-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-zhijiang-05",
+    "name": "冷水溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "lng": 109.65401,
+    "lat": 27.32374,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芷江侗族自治县的侗族村落，关联芷江碧涌芦笙舞、芷江罗卜田多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-04-24",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择冷水溪村，是因为它落在芷江侗族自治县的侗族舞蹈分布里，舞种暂记为芷江碧涌芦笙舞、芷江罗卜田多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-33",
+        "d-34"
+      ],
+      "mediaIds": [
+        "med-v-zhijiang-05-img-1",
+        "med-v-zhijiang-05-img-2",
+        "med-v-zhijiang-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-zhijiang-06",
+    "name": "楠木坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "zhijiang",
+    "lng": 109.73837,
+    "lat": 27.62442,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芷江侗族自治县的侗族村落，关联芷江罗卜田多耶、芷江碧涌芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-04-29",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择楠木坪村，是因为它落在芷江侗族自治县的侗族舞蹈分布里，舞种暂记为芷江罗卜田多耶、芷江碧涌芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-34",
+        "d-33"
+      ],
+      "mediaIds": [
+        "med-v-zhijiang-06-img-1",
+        "med-v-zhijiang-06-img-2",
+        "med-v-zhijiang-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-xinhuang-01",
+    "name": "凉伞村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "lng": 109.16174,
+    "lat": 27.22862,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。凉伞的多耶和贡溪的拦路舞是新晃两种不同的进寨方式。此条先记多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-05-04",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。凉伞的多耶和贡溪的拦路舞是新晃两种不同的进寨方式。此条先记多耶。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-xinhuang-1"
+      ],
+      "danceTypeIds": [
+        "d-35",
+        "d-36"
+      ],
+      "mediaIds": [
+        "med-v-xinhuang-01-img-1",
+        "med-v-xinhuang-01-img-2",
+        "med-v-xinhuang-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-xinhuang-02",
+    "name": "贡溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "lng": 109.20306,
+    "lat": 27.33149,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。新晃侗族自治县的侗族村落，关联新晃贡溪拦路舞、新晃凉伞多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-05-09",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择贡溪村，是因为它落在新晃侗族自治县的侗族舞蹈分布里，舞种暂记为新晃贡溪拦路舞、新晃凉伞多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-xinhuang-2"
+      ],
+      "danceTypeIds": [
+        "d-36",
+        "d-35"
+      ],
+      "mediaIds": [
+        "med-v-xinhuang-02-img-1",
+        "med-v-xinhuang-02-img-2",
+        "med-v-xinhuang-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-xinhuang-03",
+    "name": "扶罗村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "lng": 109.14923,
+    "lat": 27.10583,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。新晃侗族自治县的侗族村落，关联新晃凉伞多耶、新晃贡溪拦路舞。",
+    "fieldwork": {
+      "visitedAt": "2024-05-14",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择扶罗村，是因为它落在新晃侗族自治县的侗族舞蹈分布里，舞种暂记为新晃凉伞多耶、新晃贡溪拦路舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-35",
+        "d-36"
+      ],
+      "mediaIds": [
+        "med-v-xinhuang-03-img-1",
+        "med-v-xinhuang-03-img-2",
+        "med-v-xinhuang-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-xinhuang-04",
+    "name": "禾滩村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "lng": 109.15442,
+    "lat": 27.15449,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。新晃侗族自治县的侗族村落，关联新晃贡溪拦路舞、新晃凉伞多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-05-19",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择禾滩村，是因为它落在新晃侗族自治县的侗族舞蹈分布里，舞种暂记为新晃贡溪拦路舞、新晃凉伞多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-36",
+        "d-35"
+      ],
+      "mediaIds": [
+        "med-v-xinhuang-04-img-1",
+        "med-v-xinhuang-04-img-2",
+        "med-v-xinhuang-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-xinhuang-05",
+    "name": "李树村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "lng": 109.20747,
+    "lat": 27.16213,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。新晃侗族自治县的侗族村落，关联新晃凉伞多耶、新晃贡溪拦路舞。",
+    "fieldwork": {
+      "visitedAt": "2024-05-24",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择李树村，是因为它落在新晃侗族自治县的侗族舞蹈分布里，舞种暂记为新晃凉伞多耶、新晃贡溪拦路舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-35",
+        "d-36"
+      ],
+      "mediaIds": [
+        "med-v-xinhuang-05-img-1",
+        "med-v-xinhuang-05-img-2",
+        "med-v-xinhuang-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-xinhuang-06",
+    "name": "沙田村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "xinhuang",
+    "lng": 109.4189,
+    "lat": 27.19709,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。新晃侗族自治县的侗族村落，关联新晃贡溪拦路舞、新晃凉伞多耶。",
+    "fieldwork": {
+      "visitedAt": "2024-05-29",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择沙田村，是因为它落在新晃侗族自治县的侗族舞蹈分布里，舞种暂记为新晃贡溪拦路舞、新晃凉伞多耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-36",
+        "d-35"
+      ],
+      "mediaIds": [
+        "med-v-xinhuang-06-img-1",
+        "med-v-xinhuang-06-img-2",
+        "med-v-xinhuang-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-01",
+    "name": "高椅村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.80395,
+    "lat": 26.90895,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。高椅古村的房子很完整，舞蹈记录反而薄。哆耶先标成示例，等宗族节庆的日期核对后再改。",
+    "fieldwork": {
+      "visitedAt": "2024-06-03",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。高椅古村的房子很完整，舞蹈记录反而薄。哆耶先标成示例，等宗族节庆的日期核对后再改。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-huitong-1"
+      ],
+      "danceTypeIds": [
+        "d-31",
+        "d-32"
+      ],
+      "mediaIds": [
+        "med-v-huitong-01-img-1",
+        "med-v-huitong-01-img-2",
+        "med-v-huitong-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-02",
+    "name": "金子村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.64724,
+    "lat": 26.77991,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。会同县的侗族村落，关联会同金子岩哆耶、会同高椅哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-06-08",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择金子村，是因为它落在会同县的侗族舞蹈分布里，舞种暂记为会同金子岩哆耶、会同高椅哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-huitong-2"
+      ],
+      "danceTypeIds": [
+        "d-32",
+        "d-31"
+      ],
+      "mediaIds": [
+        "med-v-huitong-02-img-1",
+        "med-v-huitong-02-img-2",
+        "med-v-huitong-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-03",
+    "name": "岩头村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.64146,
+    "lat": 27.004,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。会同县的侗族村落，关联会同高椅哆耶、会同金子岩哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-06-13",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择岩头村，是因为它落在会同县的侗族舞蹈分布里，舞种暂记为会同高椅哆耶、会同金子岩哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-31",
+        "d-32"
+      ],
+      "mediaIds": [
+        "med-v-huitong-03-img-1",
+        "med-v-huitong-03-img-2",
+        "med-v-huitong-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-04",
+    "name": "沙溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.89174,
+    "lat": 27.08404,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。会同县的侗族村落，关联会同金子岩哆耶、会同高椅哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-06-18",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择沙溪村，是因为它落在会同县的侗族舞蹈分布里，舞种暂记为会同金子岩哆耶、会同高椅哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-32",
+        "d-31"
+      ],
+      "mediaIds": [
+        "med-v-huitong-04-img-1",
+        "med-v-huitong-04-img-2",
+        "med-v-huitong-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-05",
+    "name": "炮团村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.86444,
+    "lat": 26.87673,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。会同县的侗族村落，关联会同高椅哆耶、会同金子岩哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-06-23",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择炮团村，是因为它落在会同县的侗族舞蹈分布里，舞种暂记为会同高椅哆耶、会同金子岩哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-31",
+        "d-32"
+      ],
+      "mediaIds": [
+        "med-v-huitong-05-img-1",
+        "med-v-huitong-05-img-2",
+        "med-v-huitong-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-06",
+    "name": "蒲稳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.56393,
+    "lat": 26.87108,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。会同县的侗族村落，关联会同金子岩哆耶、会同高椅哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-06-28",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择蒲稳村，是因为它落在会同县的侗族舞蹈分布里，舞种暂记为会同金子岩哆耶、会同高椅哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-32",
+        "d-31"
+      ],
+      "mediaIds": [
+        "med-v-huitong-06-img-1",
+        "med-v-huitong-06-img-2",
+        "med-v-huitong-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-huitong-07",
+    "name": "地灵村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "huitong",
+    "lng": 109.69359,
+    "lat": 26.98603,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。会同县的侗族村落，关联会同高椅哆耶、会同金子岩哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-07-03",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择地灵村，是因为它落在会同县的侗族舞蹈分布里，舞种暂记为会同高椅哆耶、会同金子岩哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-31",
+        "d-32"
+      ],
+      "mediaIds": [
+        "med-v-huitong-07-img-1",
+        "med-v-huitong-07-img-2",
+        "med-v-huitong-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-mayang-01",
+    "name": "谭家寨村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "lng": 109.72241,
+    "lat": 27.78423,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。麻阳盘瓠祭不只是故事，步伐也在。花鼓是另一条更日常的线，此条以谭家寨为入口。",
+    "fieldwork": {
+      "visitedAt": "2024-07-08",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。麻阳盘瓠祭不只是故事，步伐也在。花鼓是另一条更日常的线，此条以谭家寨为入口。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-mayang-1"
+      ],
+      "danceTypeIds": [
+        "d-10",
+        "d-11"
+      ],
+      "mediaIds": [
+        "med-v-mayang-01-img-1",
+        "med-v-mayang-01-img-2",
+        "med-v-mayang-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-mayang-02",
+    "name": "郭公坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "lng": 109.90597,
+    "lat": 27.83932,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。麻阳苗族自治县的苗族村落，关联麻阳苗族花鼓、麻阳盘瓠祭舞。",
+    "fieldwork": {
+      "visitedAt": "2024-07-13",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择郭公坪村，是因为它落在麻阳苗族自治县的苗族舞蹈分布里，舞种暂记为麻阳苗族花鼓、麻阳盘瓠祭舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-mayang-2"
+      ],
+      "danceTypeIds": [
+        "d-11",
+        "d-10"
+      ],
+      "mediaIds": [
+        "med-v-mayang-02-img-1",
+        "med-v-mayang-02-img-2",
+        "med-v-mayang-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-mayang-03",
+    "name": "岩门村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "lng": 109.81028,
+    "lat": 27.72695,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。麻阳苗族自治县的苗族村落，关联麻阳盘瓠祭舞、麻阳苗族花鼓。",
+    "fieldwork": {
+      "visitedAt": "2024-07-18",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择岩门村，是因为它落在麻阳苗族自治县的苗族舞蹈分布里，舞种暂记为麻阳盘瓠祭舞、麻阳苗族花鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-10",
+        "d-11"
+      ],
+      "mediaIds": [
+        "med-v-mayang-03-img-1",
+        "med-v-mayang-03-img-2",
+        "med-v-mayang-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-mayang-04",
+    "name": "兰里村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "lng": 109.86578,
+    "lat": 27.80634,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。麻阳苗族自治县的苗族村落，关联麻阳苗族花鼓、麻阳盘瓠祭舞。",
+    "fieldwork": {
+      "visitedAt": "2024-07-23",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择兰里村，是因为它落在麻阳苗族自治县的苗族舞蹈分布里，舞种暂记为麻阳苗族花鼓、麻阳盘瓠祭舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-11",
+        "d-10"
+      ],
+      "mediaIds": [
+        "med-v-mayang-04-img-1",
+        "med-v-mayang-04-img-2",
+        "med-v-mayang-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-mayang-05",
+    "name": "拖冲村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "lng": 109.52889,
+    "lat": 27.63789,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。麻阳苗族自治县的苗族村落，关联麻阳盘瓠祭舞、麻阳苗族花鼓。",
+    "fieldwork": {
+      "visitedAt": "2024-07-28",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择拖冲村，是因为它落在麻阳苗族自治县的苗族舞蹈分布里，舞种暂记为麻阳盘瓠祭舞、麻阳苗族花鼓。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-10",
+        "d-11"
+      ],
+      "mediaIds": [
+        "med-v-mayang-05-img-1",
+        "med-v-mayang-05-img-2",
+        "med-v-mayang-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-mayang-06",
+    "name": "锦和村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "mayang",
+    "lng": 109.66683,
+    "lat": 27.71774,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。麻阳苗族自治县的苗族村落，关联麻阳苗族花鼓、麻阳盘瓠祭舞。",
+    "fieldwork": {
+      "visitedAt": "2024-08-02",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择锦和村，是因为它落在麻阳苗族自治县的苗族舞蹈分布里，舞种暂记为麻阳苗族花鼓、麻阳盘瓠祭舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-11",
+        "d-10"
+      ],
+      "mediaIds": [
+        "med-v-mayang-06-img-1",
+        "med-v-mayang-06-img-2",
+        "med-v-mayang-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-01",
+    "name": "长安营村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.31849,
+    "lat": 26.31878,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。长安营在南山深处。吊龙和鼓舞都先挂在城步的舞种表上，村与村的差别待写。",
+    "fieldwork": {
+      "visitedAt": "2024-08-07",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。长安营在南山深处。吊龙和鼓舞都先挂在城步的舞种表上，村与村的差别待写。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-chengbu-1"
+      ],
+      "danceTypeIds": [
+        "d-12",
+        "d-13"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-01-img-1",
+        "med-v-chengbu-01-img-2",
+        "med-v-chengbu-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-02",
+    "name": "兰蓉村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.34925,
+    "lat": 26.17873,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步长安营鼓舞、城步苗族吊龙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-08-12",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择兰蓉村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步长安营鼓舞、城步苗族吊龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-chengbu-2"
+      ],
+      "danceTypeIds": [
+        "d-13",
+        "d-12"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-02-img-1",
+        "med-v-chengbu-02-img-2",
+        "med-v-chengbu-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-03",
+    "name": "丹口村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.42644,
+    "lat": 26.69072,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步苗族吊龙舞、城步长安营鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-08-17",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择丹口村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步苗族吊龙舞、城步长安营鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-12",
+        "d-13"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-03-img-1",
+        "med-v-chengbu-03-img-2",
+        "med-v-chengbu-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-04",
+    "name": "清源村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.3009,
+    "lat": 26.47012,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步长安营鼓舞、城步苗族吊龙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-08-22",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择清源村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步长安营鼓舞、城步苗族吊龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-13",
+        "d-12"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-04-img-1",
+        "med-v-chengbu-04-img-2",
+        "med-v-chengbu-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-05",
+    "name": "汀坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.38072,
+    "lat": 26.50228,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步苗族吊龙舞、城步长安营鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-08-27",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择汀坪村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步苗族吊龙舞、城步长安营鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-12",
+        "d-13"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-05-img-1",
+        "med-v-chengbu-05-img-2",
+        "med-v-chengbu-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-06",
+    "name": "白毛坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.49055,
+    "lat": 26.46794,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步长安营鼓舞、城步苗族吊龙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-09-01",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择白毛坪村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步长安营鼓舞、城步苗族吊龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-13",
+        "d-12"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-06-img-1",
+        "med-v-chengbu-06-img-2",
+        "med-v-chengbu-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-07",
+    "name": "南山村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.32701,
+    "lat": 26.42515,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步苗族吊龙舞、城步长安营鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-09-06",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择南山村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步苗族吊龙舞、城步长安营鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-12",
+        "d-13"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-07-img-1",
+        "med-v-chengbu-07-img-2",
+        "med-v-chengbu-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-chengbu-08",
+    "name": "五团村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "chengbu",
+    "lng": 110.21112,
+    "lat": 26.35061,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。城步苗族自治县的苗族村落，关联城步长安营鼓舞、城步苗族吊龙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-09-11",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择五团村，是因为它落在城步苗族自治县的苗族舞蹈分布里，舞种暂记为城步长安营鼓舞、城步苗族吊龙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-13",
+        "d-12"
+      ],
+      "mediaIds": [
+        "med-v-chengbu-08-img-1",
+        "med-v-chengbu-08-img-2",
+        "med-v-chengbu-08-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-suining-01",
+    "name": "寨市村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "miao",
+    "countyId": "suining",
+    "lng": 110.19928,
+    "lat": 26.70752,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。绥宁的苗族芦笙和黄桑的侗族哆耶同县不同村。寨市这一条走苗族芦笙。",
+    "fieldwork": {
+      "visitedAt": "2024-09-16",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。绥宁的苗族芦笙和黄桑的侗族哆耶同县不同村。寨市这一条走苗族芦笙。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-suining-1"
+      ],
+      "danceTypeIds": [
+        "d-14"
+      ],
+      "mediaIds": [
+        "med-v-suining-01-img-1",
+        "med-v-suining-01-img-2",
+        "med-v-suining-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-suining-02",
+    "name": "黄桑村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "suining",
+    "lng": 109.98243,
+    "lat": 26.45018,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。绥宁县的侗族村落，关联绥宁黄桑哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-09-21",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择黄桑村，是因为它落在绥宁县的侗族舞蹈分布里，舞种暂记为绥宁黄桑哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-suining-2"
+      ],
+      "danceTypeIds": [
+        "d-38"
+      ],
+      "mediaIds": [
+        "med-v-suining-02-img-1",
+        "med-v-suining-02-img-2",
+        "med-v-suining-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-suining-03",
+    "name": "关峡村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "suining",
+    "lng": 109.90047,
+    "lat": 26.56062,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。绥宁县的苗族村落，关联绥宁苗族芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-09-26",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择关峡村，是因为它落在绥宁县的苗族舞蹈分布里，舞种暂记为绥宁苗族芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-14"
+      ],
+      "mediaIds": [
+        "med-v-suining-03-img-1",
+        "med-v-suining-03-img-2",
+        "med-v-suining-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-suining-04",
+    "name": "东山村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "suining",
+    "lng": 110.12905,
+    "lat": 26.46196,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。绥宁县的苗族村落，关联绥宁苗族芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-10-01",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择东山村，是因为它落在绥宁县的苗族舞蹈分布里，舞种暂记为绥宁苗族芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-14"
+      ],
+      "mediaIds": [
+        "med-v-suining-04-img-1",
+        "med-v-suining-04-img-2",
+        "med-v-suining-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-suining-05",
+    "name": "鹅公村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "miao",
+    "countyId": "suining",
+    "lng": 110.34744,
+    "lat": 26.66444,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。绥宁县的苗族村落，关联绥宁苗族芦笙舞。",
+    "fieldwork": {
+      "visitedAt": "2024-10-06",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择鹅公村，是因为它落在绥宁县的苗族舞蹈分布里，舞种暂记为绥宁苗族芦笙舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-14"
+      ],
+      "mediaIds": [
+        "med-v-suining-05-img-1",
+        "med-v-suining-05-img-2",
+        "med-v-suining-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-suining-06",
+    "name": "联民村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "dong",
+    "countyId": "suining",
+    "lng": 110.50252,
+    "lat": 26.87126,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。绥宁县的侗族村落，关联绥宁黄桑哆耶。",
+    "fieldwork": {
+      "visitedAt": "2024-10-11",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择联民村，是因为它落在绥宁县的侗族舞蹈分布里，舞种暂记为绥宁黄桑哆耶。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-38"
+      ],
+      "mediaIds": [
+        "med-v-suining-06-img-1",
+        "med-v-suining-06-img-2",
+        "med-v-suining-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-01",
+    "name": "宝镜村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.74409,
+    "lat": 24.9712,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族长鼓舞在盘王节里最完整。宝镜用来记村寨传授，不代替已有的申遗文本。",
+    "fieldwork": {
+      "visitedAt": "2024-10-16",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。江华瑶族长鼓舞在盘王节里最完整。宝镜用来记村寨传授，不代替已有的申遗文本。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-jianghua-1"
+      ],
+      "danceTypeIds": [
+        "d-39",
+        "d-40"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-01-img-1",
+        "med-v-jianghua-01-img-2",
+        "med-v-jianghua-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-02",
+    "name": "井头湾村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.67007,
+    "lat": 24.84464,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族自治县的瑶族村落，关联江华宝镜盘王舞、江华水口长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-10-21",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择井头湾村，是因为它落在江华瑶族自治县的瑶族舞蹈分布里，舞种暂记为江华宝镜盘王舞、江华水口长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-jianghua-2"
+      ],
+      "danceTypeIds": [
+        "d-40",
+        "d-41"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-02-img-1",
+        "med-v-jianghua-02-img-2",
+        "med-v-jianghua-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-03",
+    "name": "大圩村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.66573,
+    "lat": 24.95355,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族自治县的瑶族村落，关联江华水口长鼓舞、江华大圩长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-10-26",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择大圩村，是因为它落在江华瑶族自治县的瑶族舞蹈分布里，舞种暂记为江华水口长鼓舞、江华大圩长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-41",
+        "d-46"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-03-img-1",
+        "med-v-jianghua-03-img-2",
+        "med-v-jianghua-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-04",
+    "name": "水口村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.49195,
+    "lat": 24.72158,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族自治县的瑶族村落，关联江华大圩长鼓舞、江华瑶族长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-10-31",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择水口村，是因为它落在江华瑶族自治县的瑶族舞蹈分布里，舞种暂记为江华大圩长鼓舞、江华瑶族长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-46",
+        "d-39"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-04-img-1",
+        "med-v-jianghua-04-img-2",
+        "med-v-jianghua-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-05",
+    "name": "白芒营村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.62436,
+    "lat": 25.1068,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族自治县的瑶族村落，关联江华瑶族长鼓舞、江华宝镜盘王舞。",
+    "fieldwork": {
+      "visitedAt": "2024-11-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择白芒营村，是因为它落在江华瑶族自治县的瑶族舞蹈分布里，舞种暂记为江华瑶族长鼓舞、江华宝镜盘王舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-39",
+        "d-40"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-05-img-1",
+        "med-v-jianghua-05-img-2",
+        "med-v-jianghua-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-06",
+    "name": "涛圩村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.94981,
+    "lat": 25.00376,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族自治县的瑶族村落，关联江华宝镜盘王舞、江华水口长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-11-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择涛圩村，是因为它落在江华瑶族自治县的瑶族舞蹈分布里，舞种暂记为江华宝镜盘王舞、江华水口长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-40",
+        "d-41"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-06-img-1",
+        "med-v-jianghua-06-img-2",
+        "med-v-jianghua-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jianghua-07",
+    "name": "湘江村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jianghua",
+    "lng": 111.55416,
+    "lat": 24.89515,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江华瑶族自治县的瑶族村落，关联江华水口长鼓舞、江华大圩长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-11-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择湘江村，是因为它落在江华瑶族自治县的瑶族舞蹈分布里，舞种暂记为江华水口长鼓舞、江华大圩长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-41",
+        "d-46"
+      ],
+      "mediaIds": [
+        "med-v-jianghua-07-img-1",
+        "med-v-jianghua-07-img-2",
+        "med-v-jianghua-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jiangyong-01",
+    "name": "勾蓝瑶寨",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "lng": 111.24556,
+    "lat": 25.19364,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。勾蓝能看见的长鼓展演，和兰溪夜里本族人跳的盘王舞，要分开写。此条先占勾蓝。",
+    "fieldwork": {
+      "visitedAt": "2024-11-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。勾蓝能看见的长鼓展演，和兰溪夜里本族人跳的盘王舞，要分开写。此条先占勾蓝。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-jiangyong-1"
+      ],
+      "danceTypeIds": [
+        "d-42",
+        "d-43"
+      ],
+      "mediaIds": [
+        "med-v-jiangyong-01-img-1",
+        "med-v-jiangyong-01-img-2",
+        "med-v-jiangyong-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jiangyong-02",
+    "name": "兰溪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "lng": 111.34906,
+    "lat": 25.11076,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江永县的瑶族村落，关联江永兰溪盘王舞、江永勾蓝瑶族长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2024-11-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择兰溪村，是因为它落在江永县的瑶族舞蹈分布里，舞种暂记为江永兰溪盘王舞、江永勾蓝瑶族长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-jiangyong-2"
+      ],
+      "danceTypeIds": [
+        "d-43",
+        "d-42"
+      ],
+      "mediaIds": [
+        "med-v-jiangyong-02-img-1",
+        "med-v-jiangyong-02-img-2",
+        "med-v-jiangyong-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jiangyong-03",
+    "name": "夏层铺村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "lng": 111.33493,
+    "lat": 25.17868,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江永县的瑶族村落，关联江永勾蓝瑶族长鼓舞、江永兰溪盘王舞。",
+    "fieldwork": {
+      "visitedAt": "2024-11-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择夏层铺村，是因为它落在江永县的瑶族舞蹈分布里，舞种暂记为江永勾蓝瑶族长鼓舞、江永兰溪盘王舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-42",
+        "d-43"
+      ],
+      "mediaIds": [
+        "med-v-jiangyong-03-img-1",
+        "med-v-jiangyong-03-img-2",
+        "med-v-jiangyong-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jiangyong-04",
+    "name": "松柏村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "lng": 111.06079,
+    "lat": 24.96289,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江永县的瑶族村落，关联江永兰溪盘王舞、江永勾蓝瑶族长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-03-06",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择松柏村，是因为它落在江永县的瑶族舞蹈分布里，舞种暂记为江永兰溪盘王舞、江永勾蓝瑶族长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-43",
+        "d-42"
+      ],
+      "mediaIds": [
+        "med-v-jiangyong-04-img-1",
+        "med-v-jiangyong-04-img-2",
+        "med-v-jiangyong-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jiangyong-05",
+    "name": "千家峒村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "lng": 111.10947,
+    "lat": 25.1308,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江永县的瑶族村落，关联江永勾蓝瑶族长鼓舞、江永兰溪盘王舞。",
+    "fieldwork": {
+      "visitedAt": "2023-03-11",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择千家峒村，是因为它落在江永县的瑶族舞蹈分布里，舞种暂记为江永勾蓝瑶族长鼓舞、江永兰溪盘王舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-42",
+        "d-43"
+      ],
+      "mediaIds": [
+        "med-v-jiangyong-05-img-1",
+        "med-v-jiangyong-05-img-2",
+        "med-v-jiangyong-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-jiangyong-06",
+    "name": "允山村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "jiangyong",
+    "lng": 111.49139,
+    "lat": 25.05962,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。江永县的瑶族村落，关联江永兰溪盘王舞、江永勾蓝瑶族长鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-03-16",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择允山村，是因为它落在江永县的瑶族舞蹈分布里，舞种暂记为江永兰溪盘王舞、江永勾蓝瑶族长鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-43",
+        "d-42"
+      ],
+      "mediaIds": [
+        "med-v-jiangyong-06-img-1",
+        "med-v-jiangyong-06-img-2",
+        "med-v-jiangyong-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-01",
+    "name": "芙蓉桥村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 110.18193,
+    "lat": 29.56201,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。芙蓉桥一带白族仗鼓舞、九子鞭、霸王鞭常常同场。此条以仗鼓舞为主标签。",
+    "fieldwork": {
+      "visitedAt": "2023-03-21",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。芙蓉桥一带白族仗鼓舞、九子鞭、霸王鞭常常同场。此条以仗鼓舞为主标签。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-sangzhi-1"
+      ],
+      "danceTypeIds": [
+        "d-47",
+        "d-48"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-01-img-1",
+        "med-v-sangzhi-01-img-2",
+        "med-v-sangzhi-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-02",
+    "name": "洪家关村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 109.91687,
+    "lat": 29.51676,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。桑植县的白族村落，关联桑植九子鞭、桑植霸王鞭。",
+    "fieldwork": {
+      "visitedAt": "2023-03-26",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择洪家关村，是因为它落在桑植县的白族舞蹈分布里，舞种暂记为桑植九子鞭、桑植霸王鞭。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-sangzhi-2"
+      ],
+      "danceTypeIds": [
+        "d-48",
+        "d-49"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-02-img-1",
+        "med-v-sangzhi-02-img-2",
+        "med-v-sangzhi-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-03",
+    "name": "刘家坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 110.31994,
+    "lat": 29.53445,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。桑植县的白族村落，关联桑植霸王鞭、桑植游神舞。",
+    "fieldwork": {
+      "visitedAt": "2023-03-31",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择刘家坪村，是因为它落在桑植县的白族舞蹈分布里，舞种暂记为桑植霸王鞭、桑植游神舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-49",
+        "d-50"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-03-img-1",
+        "med-v-sangzhi-03-img-2",
+        "med-v-sangzhi-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-04",
+    "name": "马合口村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 109.89212,
+    "lat": 29.61742,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。桑植县的白族村落，关联桑植游神舞、桑植白族仗鼓舞。",
+    "fieldwork": {
+      "visitedAt": "2023-04-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择马合口村，是因为它落在桑植县的白族舞蹈分布里，舞种暂记为桑植游神舞、桑植白族仗鼓舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-50",
+        "d-47"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-04-img-1",
+        "med-v-sangzhi-04-img-2",
+        "med-v-sangzhi-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-05",
+    "name": "淋溪河村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 110.11632,
+    "lat": 29.40915,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。桑植县的白族村落，关联桑植白族仗鼓舞、桑植九子鞭。",
+    "fieldwork": {
+      "visitedAt": "2023-04-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择淋溪河村，是因为它落在桑植县的白族舞蹈分布里，舞种暂记为桑植白族仗鼓舞、桑植九子鞭。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-47",
+        "d-48"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-05-img-1",
+        "med-v-sangzhi-05-img-2",
+        "med-v-sangzhi-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-06",
+    "name": "瑞塔铺村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 110.27022,
+    "lat": 29.38901,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。桑植县的白族村落，关联桑植九子鞭、桑植霸王鞭。",
+    "fieldwork": {
+      "visitedAt": "2023-04-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择瑞塔铺村，是因为它落在桑植县的白族舞蹈分布里，舞种暂记为桑植九子鞭、桑植霸王鞭。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-48",
+        "d-49"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-06-img-1",
+        "med-v-sangzhi-06-img-2",
+        "med-v-sangzhi-06-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-sangzhi-07",
+    "name": "官地坪村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "bai",
+    "countyId": "sangzhi",
+    "lng": 110.29255,
+    "lat": 29.58201,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。桑植县的白族村落，关联桑植霸王鞭、桑植游神舞。",
+    "fieldwork": {
+      "visitedAt": "2023-04-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择官地坪村，是因为它落在桑植县的白族舞蹈分布里，舞种暂记为桑植霸王鞭、桑植游神舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-49",
+        "d-50"
+      ],
+      "mediaIds": [
+        "med-v-sangzhi-07-img-1",
+        "med-v-sangzhi-07-img-2",
+        "med-v-sangzhi-07-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-rucheng-01",
+    "name": "南洞村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "han",
+    "countyId": "rucheng",
+    "lng": 113.66981,
+    "lat": 25.55009,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。汝城香火龙是社火，也是一套身体技术。南洞这一条先占舞队，不写尚未核实的传承谱系。",
+    "fieldwork": {
+      "visitedAt": "2023-04-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。汝城香火龙是社火，也是一套身体技术。南洞这一条先占舞队，不写尚未核实的传承谱系。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-rucheng-1"
+      ],
+      "danceTypeIds": [
+        "d-53",
+        "d-54"
+      ],
+      "mediaIds": [
+        "med-v-rucheng-01-img-1",
+        "med-v-rucheng-01-img-2",
+        "med-v-rucheng-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-rucheng-02",
+    "name": "热水村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "han",
+    "countyId": "rucheng",
+    "lng": 113.91227,
+    "lat": 25.70204,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。汝城县的汉族村落，关联汝城南洞香火龙、汝城香火龙。",
+    "fieldwork": {
+      "visitedAt": "2023-04-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择热水村，是因为它落在汝城县的汉族舞蹈分布里，舞种暂记为汝城南洞香火龙、汝城香火龙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-rucheng-2"
+      ],
+      "danceTypeIds": [
+        "d-54",
+        "d-53"
+      ],
+      "mediaIds": [
+        "med-v-rucheng-02-img-1",
+        "med-v-rucheng-02-img-2",
+        "med-v-rucheng-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-rucheng-03",
+    "name": "田庄村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "han",
+    "countyId": "rucheng",
+    "lng": 113.75625,
+    "lat": 25.56469,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。汝城县的汉族村落，关联汝城香火龙、汝城南洞香火龙。",
+    "fieldwork": {
+      "visitedAt": "2023-05-05",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择田庄村，是因为它落在汝城县的汉族舞蹈分布里，舞种暂记为汝城香火龙、汝城南洞香火龙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-53",
+        "d-54"
+      ],
+      "mediaIds": [
+        "med-v-rucheng-03-img-1",
+        "med-v-rucheng-03-img-2",
+        "med-v-rucheng-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-rucheng-04",
+    "name": "土桥村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "han",
+    "countyId": "rucheng",
+    "lng": 113.80833,
+    "lat": 25.69677,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。汝城县的汉族村落，关联汝城南洞香火龙、汝城香火龙。",
+    "fieldwork": {
+      "visitedAt": "2023-05-10",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择土桥村，是因为它落在汝城县的汉族舞蹈分布里，舞种暂记为汝城南洞香火龙、汝城香火龙。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-54",
+        "d-53"
+      ],
+      "mediaIds": [
+        "med-v-rucheng-04-img-1",
+        "med-v-rucheng-04-img-2",
+        "med-v-rucheng-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-anhua-01",
+    "name": "高城村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "han",
+    "countyId": "anhua",
+    "lng": 111.38412,
+    "lat": 28.28062,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。梅山傩舞和唐家观的狩猎祭不混成一个节目。高城只预留傩步、法器和开坛顺序三个空字段。",
+    "fieldwork": {
+      "visitedAt": "2023-05-15",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。梅山傩舞和唐家观的狩猎祭不混成一个节目。高城只预留傩步、法器和开坛顺序三个空字段。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-anhua-1"
+      ],
+      "danceTypeIds": [
+        "d-51",
+        "d-52"
+      ],
+      "mediaIds": [
+        "med-v-anhua-01-img-1",
+        "med-v-anhua-01-img-2",
+        "med-v-anhua-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-anhua-02",
+    "name": "唐家观村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "han",
+    "countyId": "anhua",
+    "lng": 111.02647,
+    "lat": 28.38509,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。安化县的汉族村落，关联安化唐家观狩猎祭舞、安化梅山傩舞。",
+    "fieldwork": {
+      "visitedAt": "2023-05-20",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择唐家观村，是因为它落在安化县的汉族舞蹈分布里，舞种暂记为安化唐家观狩猎祭舞、安化梅山傩舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-anhua-2"
+      ],
+      "danceTypeIds": [
+        "d-52",
+        "d-51"
+      ],
+      "mediaIds": [
+        "med-v-anhua-02-img-1",
+        "med-v-anhua-02-img-2",
+        "med-v-anhua-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longhui-01",
+    "name": "虎形山村",
+    "sample": true,
+    "featured": true,
+    "ethnicGroupId": "yao",
+    "countyId": "longhui",
+    "lng": 110.96539,
+    "lat": 27.34643,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。花瑶呜哇是歌舞，不只是歌。虎形山这一条要求以后的录像同时留下歌声和步伐。",
+    "fieldwork": {
+      "visitedAt": "2023-05-25",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例。花瑶呜哇是歌舞，不只是歌。虎形山这一条要求以后的录像同时留下歌声和步伐。照片、录像和口述录音都还没有放入对应文件夹。",
+      "inheritorIds": [
+        "inh-longhui-1"
+      ],
+      "danceTypeIds": [
+        "d-44",
+        "d-45"
+      ],
+      "mediaIds": [
+        "med-v-longhui-01-img-1",
+        "med-v-longhui-01-img-2",
+        "med-v-longhui-01-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longhui-02",
+    "name": "崇木凼村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "longhui",
+    "lng": 110.98127,
+    "lat": 27.53476,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。隆回县的瑶族村落，关联隆回虎形山讨僚饭歌舞、隆回花瑶呜哇歌舞。",
+    "fieldwork": {
+      "visitedAt": "2023-05-30",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择崇木凼村，是因为它落在隆回县的瑶族舞蹈分布里，舞种暂记为隆回虎形山讨僚饭歌舞、隆回花瑶呜哇歌舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [
+        "inh-longhui-2"
+      ],
+      "danceTypeIds": [
+        "d-45",
+        "d-44"
+      ],
+      "mediaIds": [
+        "med-v-longhui-02-img-1",
+        "med-v-longhui-02-img-2",
+        "med-v-longhui-02-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longhui-03",
+    "name": "茅坳村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "longhui",
+    "lng": 111.12829,
+    "lat": 27.13654,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。隆回县的瑶族村落，关联隆回花瑶呜哇歌舞、隆回虎形山讨僚饭歌舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-04",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择茅坳村，是因为它落在隆回县的瑶族舞蹈分布里，舞种暂记为隆回花瑶呜哇歌舞、隆回虎形山讨僚饭歌舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-44",
+        "d-45"
+      ],
+      "mediaIds": [
+        "med-v-longhui-03-img-1",
+        "med-v-longhui-03-img-2",
+        "med-v-longhui-03-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longhui-04",
+    "name": "大托村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "longhui",
+    "lng": 110.70628,
+    "lat": 27.45666,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。隆回县的瑶族村落，关联隆回虎形山讨僚饭歌舞、隆回花瑶呜哇歌舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-09",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择大托村，是因为它落在隆回县的瑶族舞蹈分布里，舞种暂记为隆回虎形山讨僚饭歌舞、隆回花瑶呜哇歌舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-45",
+        "d-44"
+      ],
+      "mediaIds": [
+        "med-v-longhui-04-img-1",
+        "med-v-longhui-04-img-2",
+        "med-v-longhui-04-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longhui-05",
+    "name": "水洞村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "longhui",
+    "lng": 110.79664,
+    "lat": 27.26686,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。隆回县的瑶族村落，关联隆回花瑶呜哇歌舞、隆回虎形山讨僚饭歌舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-14",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择水洞村，是因为它落在隆回县的瑶族舞蹈分布里，舞种暂记为隆回花瑶呜哇歌舞、隆回虎形山讨僚饭歌舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-44",
+        "d-45"
+      ],
+      "mediaIds": [
+        "med-v-longhui-05-img-1",
+        "med-v-longhui-05-img-2",
+        "med-v-longhui-05-vid"
+      ]
+    }
+  },
+  {
+    "id": "v-longhui-06",
+    "name": "小沙江村",
+    "sample": true,
+    "featured": false,
+    "ethnicGroupId": "yao",
+    "countyId": "longhui",
+    "lng": 110.66746,
+    "lat": 27.56937,
+    "coordinateNote": "示例。点位落在所属县域多边形内，不是实测 GPS。正式录入时请改成田野定位。",
+    "summary": "示例。隆回县的瑶族村落，关联隆回虎形山讨僚饭歌舞、隆回花瑶呜哇歌舞。",
+    "fieldwork": {
+      "visitedAt": "2023-06-19",
+      "basis": "活态舞蹈、可访舞队、村寨空间仍在（示例标准）。",
+      "notes": "示例田野笔记。选择小沙江村，是因为它落在隆回县的瑶族舞蹈分布里，舞种暂记为隆回虎形山讨僚饭歌舞、隆回花瑶呜哇歌舞。到访日期、受访人和媒体都是占位，替换时请保留字段结构。",
+      "inheritorIds": [],
+      "danceTypeIds": [
+        "d-45",
+        "d-44"
+      ],
+      "mediaIds": [
+        "med-v-longhui-06-img-1",
+        "med-v-longhui-06-img-2",
+        "med-v-longhui-06-vid"
+      ]
+    }
+  }
+]
